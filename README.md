@@ -1,10 +1,29 @@
-# GitHub Trending 🚀
+🚀 GitHub Trending
 
-Discover what's gaining attention across GitHub. This repository tracks trending open-source projects across **all technologies**, with a dedicated focus on AI and developer tools.
+Discover the projects shaping the future of technology.
 
-> **Automated updates:** GitHub Actions refreshes this README daily using GitHub's public Trending pages. Rankings and star counts can change throughout the day.
+Explore what's trending across GitHub, from AI and machine learning to web development, programming languages, developer tools and open-source innovation.
 
-## Trending now
+
+
+
+
+
+⭐ Enjoy discovering open-source projects? Give this repository a star and help more people find it!
+
+🌍 What you'll discover
+
+🔥 Daily Trending: Projects gaining attention today.
+
+📅 Weekly Trending: Popular projects throughout the week.
+
+🗓️ Monthly Trending: Projects building momentum over time.
+
+🤖 AI & Developer Tools: Discover AI agents, LLMs, automation and coding tools.
+
+💻 All Technologies: Explore projects across programming languages and ecosystems.
+
+Automatically updated every day using GitHub Actions and GitHub's public Trending pages.
 
 <!-- TRENDING:START -->
 
