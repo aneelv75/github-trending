@@ -1,6 +1,6 @@
 🚀 GitHub Trending
 <p align="center">
-  <img src="github-trending-banner.png" alt="GitHub Trending - Discover, Explore, Build" width="100%">
+ <img src="github-trending-banner.png.png" alt="GitHub Trending - Discover, Explore, Build" width="100%">
 </p>
 Discover the projects shaping the future of technology.
 
