@@ -1,5 +1,7 @@
 🚀 GitHub Trending
-
+<p align="center">
+  <img src="github-trending-banner.png" alt="GitHub Trending - Discover, Explore, Build" width="100%">
+</p>
 Discover the projects shaping the future of technology.
 
 Explore what's trending across GitHub, from AI and machine learning to web development, programming languages, developer tools and open-source innovation.
