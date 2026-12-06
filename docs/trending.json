@@ -1,13 +1,13 @@
 {
-  "updated_at": "2026-12-06 14:50 UTC",
+  "updated_at": "2026-12-06 14:52 UTC",
   "daily": [
     {
       "repo": "Niko1221/Strata",
       "url": "https://github.com/Niko1221/Strata",
       "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
       "language": "C++",
-      "stars": "52,960",
-      "forks": "6,100",
+      "stars": "52,961",
+      "forks": "6,101",
       "period_stars": "1,171 stars today"
     },
     {
@@ -15,7 +15,7 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": "91,490",
+      "stars": "91,491",
       "forks": "39,678",
       "period_stars": "276 stars today"
     },
@@ -24,7 +24,7 @@
       "url": "https://github.com/andrewyng/openworker",
       "description": "No description provided.",
       "language": "Python",
-      "stars": "21,141",
+      "stars": "21,142",
       "forks": "3,064",
       "period_stars": "423 stars today"
     },
@@ -60,7 +60,7 @@
       "url": "https://github.com/debpalash/VoiceStudio",
       "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
       "language": "Python",
-      "stars": "123,998",
+      "stars": "124,000",
       "forks": "13,904",
       "period_stars": "756 stars today"
     },
@@ -69,7 +69,7 @@
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars": "6,792",
+      "stars": "6,794",
       "forks": "578",
       "period_stars": "2,810 stars today"
     },
@@ -79,7 +79,7 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "stars": "81,490",
-      "forks": "7,692",
+      "forks": "7,693",
       "period_stars": "476 stars today"
     },
     {
@@ -125,7 +125,7 @@
       "url": "https://github.com/VoltAgent/awesome-design-md",
       "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
       "language": "Not specified",
-      "stars": "135,507",
+      "stars": "135,508",
       "forks": "14,872",
       "period_stars": "4,625 stars this week"
     },
@@ -135,7 +135,7 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "stars": "45,875",
-      "forks": "8,856",
+      "forks": "8,857",
       "period_stars": "2,158 stars this week"
     },
     {
@@ -143,7 +143,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": "81,297",
+      "stars": "81,298",
       "forks": "7,561",
       "period_stars": "4,425 stars this week"
     },
@@ -152,7 +152,7 @@
       "url": "https://github.com/zhouxiaoka/autoclip",
       "description": "AutoClip｜The open-source OpusClip alternative — local-first AI clipping & MCP server, zero subscriptions. 一个链接，一键出片。开源 AI 视频剪辑桌面工具，将播客、访谈、课程等长视频自动剪成短视频，生成字幕、封面和发布文案，适配抖音、小红书、TikTok、Reels 与 YouTube Shorts。",
       "language": "Python",
-      "stars": "22,523",
+      "stars": "22,524",
       "forks": "3,123",
       "period_stars": "4,478 stars this week"
     },
@@ -161,7 +161,7 @@
       "url": "https://github.com/stablyai/orca",
       "description": "Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.",
       "language": "TypeScript",
-      "stars": "159,585",
+      "stars": "159,587",
       "forks": "10,298",
       "period_stars": "14,537 stars this week"
     },
@@ -179,7 +179,7 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": "35,752",
+      "stars": "35,753",
       "forks": "3,534",
       "period_stars": "8,163 stars this week"
     },
@@ -188,7 +188,7 @@
       "url": "https://github.com/kunkundi/crossdesk",
       "description": "A lightweight, cross-platform remote desktop software with support for Web Client access | 一款支持 Web 客户端访问的轻量级跨平台远程桌面软件。",
       "language": "C++",
-      "stars": "11,993",
+      "stars": "11,994",
       "forks": "1,333",
       "period_stars": "2,930 stars this week"
     },
@@ -197,7 +197,7 @@
       "url": "https://github.com/cathrynlavery/diagram-design",
       "description": "Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.",
       "language": "HTML",
-      "stars": "79,786",
+      "stars": "79,787",
       "forks": "5,607",
       "period_stars": "4,816 stars this week"
     },
@@ -224,7 +224,7 @@
       "url": "https://github.com/cursor/plugins",
       "description": "Cursor plugin specification and official plugins",
       "language": "TypeScript",
-      "stars": "22,037",
+      "stars": "22,039",
       "forks": "2,771",
       "period_stars": "1,728 stars this week"
     },
@@ -233,7 +233,7 @@
       "url": "https://github.com/bitcoin/bitcoin",
       "description": "Bitcoin Core integration/staging tree",
       "language": "C++",
-      "stars": "91,490",
+      "stars": "91,491",
       "forks": "39,678",
       "period_stars": "496 stars this week"
     },
@@ -253,7 +253,7 @@
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "description": "A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.",
       "language": "Python",
-      "stars": "35,752",
+      "stars": "35,754",
       "forks": "3,534",
       "period_stars": "30,565 stars this month"
     },
@@ -289,7 +289,7 @@
       "url": "https://github.com/mvanhorn/last30days-skill",
       "description": "The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.",
       "language": "Python",
-      "stars": "81,297",
+      "stars": "81,298",
       "forks": "7,561",
       "period_stars": "14,560 stars this month"
     },
@@ -308,7 +308,7 @@
       "description": "Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more",
       "language": "Python",
       "stars": "45,875",
-      "forks": "8,856",
+      "forks": "8,857",
       "period_stars": "6,332 stars this month"
     },
     {
@@ -316,7 +316,7 @@
       "url": "https://github.com/pingdotgg/t3code",
       "description": "The best way to control Claude Code, Codex and more from any computer or phone",
       "language": "TypeScript",
-      "stars": "90,820",
+      "stars": "90,823",
       "forks": "15,655",
       "period_stars": "43,200 stars this month"
     },
@@ -352,7 +352,7 @@
       "url": "https://github.com/ZhuLinsen/daily_stock_analysis",
       "description": "LLM 驱动的多市场股票智能分析系统：多源行情、实时新闻、决策看板与自动推送，支持零成本定时运行。 LLM-powered multi-market stock analysis system with multi-source market data, real-time news, decision dashboard, automated notifications, and cost-free scheduled runs.",
       "language": "Python",
-      "stars": "76,326",
+      "stars": "76,327",
       "forks": "59,600",
       "period_stars": "8,847 stars this month"
     },
@@ -435,7 +435,7 @@
       "url": "https://github.com/RinDig/icm-architect",
       "description": "Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
       "language": "Python",
-      "stars": "6,792",
+      "stars": "6,794",
       "forks": "578",
       "period_stars": "2,810 stars today"
     },
@@ -445,7 +445,7 @@
       "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
       "language": "Python",
       "stars": "81,490",
-      "forks": "7,692",
+      "forks": "7,693",
       "period_stars": "476 stars today"
     },
     {
