@@ -1,0 +1,279 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0d1117">
+  <title>GitHub Trending | Discover Open Source</title>
+  <meta name="description" content="Discover trending GitHub repositories across AI, programming languages and developer tools. Updated daily.">
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #0d1117;
+      --panel: #161b22;
+      --border: #30363d;
+      --text: #e6edf3;
+      --muted: #8b949e;
+      --green: #3fb950;
+      --blue: #58a6ff;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: Inter, system-ui, -apple-system, sans-serif;
+    }
+    a { color: inherit; text-decoration: none; }
+    .container { max-width: 1120px; margin: auto; padding: 24px; }
+    header {
+      display: flex; justify-content: space-between;
+      align-items: center; gap: 16px; flex-wrap: wrap;
+      padding: 16px 0; border-bottom: 1px solid var(--border);
+    }
+    .brand { font-size: 21px; font-weight: 800; }
+    .brand span { color: var(--green); }
+    .github-link {
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 9px 14px; font-size: 13px;
+    }
+    .hero { padding: 55px 0 35px; }
+    .eyebrow { color: var(--green); font-weight: 700; font-size: 12px; letter-spacing: 2px; }
+    h1 { font-size: clamp(34px, 6vw, 56px); line-height: 1.1; margin: 14px 0; }
+    .hero p { color: var(--muted); max-width: 650px; line-height: 1.7; }
+    .stats { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 25px; }
+    .stat {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 10px; padding: 13px 17px; min-width: 125px;
+    }
+    .stat strong { display: block; font-size: 19px; }
+    .stat small { color: var(--muted); }
+    .toolbar {
+      display: flex; gap: 12px; flex-wrap: wrap; margin: 25px 0 15px;
+    }
+    input, select {
+      background: var(--panel); color: var(--text);
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 12px; font-size: 14px; outline: none;
+    }
+    input { flex: 1; min-width: 200px; }
+    select { min-width: 155px; }
+    .tabs { display: flex; gap: 8px; margin: 20px 0; flex-wrap: wrap; }
+    .tab {
+      cursor: pointer; background: var(--panel); color: var(--muted);
+      border: 1px solid var(--border); border-radius: 8px;
+      padding: 10px 17px; font-size: 14px;
+    }
+    .tab.active { color: var(--text); border-color: var(--green); }
+    .section-title {
+      display: flex; justify-content: space-between;
+      align-items: center; gap: 10px; margin: 30px 0 15px;
+    }
+    .section-title h2 { font-size: 20px; }
+    .section-title span { color: var(--muted); font-size: 12px; }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+      gap: 15px;
+    }
+    .repo {
+      background: var(--panel); border: 1px solid var(--border);
+      border-radius: 12px; padding: 18px;
+      transition: border-color .2s, transform .2s;
+    }
+    .repo:hover { border-color: var(--blue); transform: translateY(-2px); }
+    .repo-name { color: var(--blue); font-weight: 700; font-size: 16px; }
+    .repo p { color: var(--muted); font-size: 13px; line-height: 1.6; min-height: 42px; }
+    .language {
+      display: inline-block; color: var(--green);
+      font-size: 12px; background: #183323;
+      padding: 4px 8px; border-radius: 20px;
+    }
+    .repo-meta {
+      display: flex; gap: 15px; color: var(--muted);
+      font-size: 12px; margin-top: 17px; flex-wrap: wrap;
+    }
+    .empty { color: var(--muted); padding: 30px; text-align: center; }
+    .footer {
+      margin-top: 60px; padding: 25px 0;
+      border-top: 1px solid var(--border);
+      color: var(--muted); font-size: 13px; text-align: center;
+      line-height: 1.8;
+    }
+    .footer a { color: var(--blue); }
+    @media(max-width: 600px) {
+      .container { padding: 16px; }
+      .hero { padding-top: 35px; }
+      .stat { flex: 1; }
+    }
+  </style>
+</head>
+<body>
+<div class="container">
+  <header>
+    <a class="brand" href="#">GitHub <span>Trending</span> 🚀</a>
+    <a class="github-link" href="https://github.com/aneelv75/github-trending" target="_blank" rel="noopener">⭐ Star on GitHub</a>
+  </header>
+
+  <section class="hero">
+    <div class="eyebrow">DISCOVER • EXPLORE • BUILD</div>
+    <h1>Discover what's<br>trending on GitHub.</h1>
+    <p>Explore rising open-source projects across AI, machine learning, programming languages and developer tools. Find your next project to learn from or build with.</p>
+    <div class="stats">
+      <div class="stat"><strong id="repoCount">--</strong><small>Repositories</small></div>
+      <div class="stat"><strong>Daily</strong><small>Updates</small></div>
+      <div class="stat"><strong>Open</strong><small>Source</small></div>
+    </div>
+  </section>
+
+  <div class="section-title">
+    <h2>🔥 Explore Trending Projects</h2>
+    <span id="updated">Loading update date...</span>
+  </div>
+
+  <div class="toolbar">
+    <input id="search" type="search" placeholder="Search repositories, topics or languages...">
+    <select id="language">
+      <option value="">All languages</option>
+    </select>
+  </div>
+
+  <div class="tabs">
+    <button class="tab active" data-period="daily">🔥 Daily</button>
+    <button class="tab" data-period="weekly">📅 Weekly</button>
+    <button class="tab" data-period="monthly">🗓️ Monthly</button>
+    <button class="tab" data-period="ai">🤖 AI & Tools</button>
+  </div>
+
+  <div class="section-title">
+    <h2 id="listTitle">Daily Trending</h2>
+    <span id="resultCount"></span>
+  </div>
+  <div class="grid" id="repositories">
+    <div class="empty">Loading trending repositories...</div>
+  </div>
+
+  <footer class="footer">
+    <p>Built for developers and open-source explorers.</p>
+    <p>Data sourced from GitHub Trending. This is an independent community project.</p>
+    <p><a href="https://github.com/aneelv75/github-trending">View source code on GitHub</a></p>
+  </footer>
+</div>
+
+<script>
+  const DATA_URL = "./trending.json";
+  let data = {};
+  let period = "daily";
+
+  const $ = id => document.getElementById(id);
+
+  function getRepos() {
+    const value = data[period];
+    if (Array.isArray(value)) return value;
+    if (value && Array.isArray(value.repositories)) return value.repositories;
+    if (value && Array.isArray(value.repos)) return value.repos;
+    return [];
+  }
+
+  function normalize(repo) {
+    return {
+   name: repo.repo || repo.name || repo.repository || repo.full_name || "Unknown repository",
+      url: repo.url || repo.link || repo.html_url || "#",
+      description: repo.description || "No description available.",
+      language: repo.language || "Other",
+      stars: repo.stars || repo.stars_today || repo.total_stars || 0,
+  today: repo.today || repo.stars_today || repo.today_stars || repo.period_stars || ""
+    };
+  }
+
+  function formatStars(value) {
+    if (typeof value === "number") return value.toLocaleString();
+    return value || "—";
+  }
+
+  function render() {
+    const query = $("search").value.toLowerCase();
+    const selectedLanguage = $("language").value;
+    const repos = getRepos().map(normalize).filter(repo => {
+      const matchesSearch = [repo.name, repo.description, repo.language]
+        .join(" ").toLowerCase().includes(query);
+      const matchesLanguage = !selectedLanguage || repo.language === selectedLanguage;
+      return matchesSearch && matchesLanguage;
+    });
+
+    $("repoCount").textContent = getRepos().length;
+    $("resultCount").textContent = `${repos.length} projects`;
+    $("listTitle").textContent = {
+      daily: "🔥 Daily Trending",
+      weekly: "📅 Weekly Trending",
+      monthly: "🗓️ Monthly Trending",
+      ai: "🤖 AI & Developer Tools"
+    }[period];
+
+    $("repositories").innerHTML = repos.length ? repos.map(repo => `
+      <article class="repo">
+        <a class="repo-name" href="${escapeHTML(repo.url)}" target="_blank" rel="noopener">
+          ${escapeHTML(repo.name)}
+        </a>
+        <p>${escapeHTML(repo.description)}</p>
+        <span class="language">${escapeHTML(repo.language)}</span>
+        <div class="repo-meta">
+          <span>⭐ ${escapeHTML(formatStars(repo.stars))} stars</span>
+          ${repo.today ? `<span>↗ ${escapeHTML(String(repo.today))} today</span>` : ""}
+        </div>
+      </article>
+    `).join("") : '<div class="empty">No matching repositories found.</div>';
+  }
+
+  function escapeHTML(value) {
+    return String(value).replace(/[&<>"']/g, char => ({
+      "&": "&amp;", "<": "&lt;", ">": "&gt;",
+      '"': "&quot;", "'": "&#39;"
+    })[char]);
+  }
+
+  function setupLanguages() {
+    const languages = [...new Set(
+      ["daily", "weekly", "monthly", "ai"]
+        .flatMap(key => (data[key] || []).map(repo => repo.language).filter(Boolean))
+    )].sort();
+
+    $("language").innerHTML = '<option value="">All languages</option>' +
+      languages.map(lang => `<option value="${escapeHTML(lang)}">${escapeHTML(lang)}</option>`).join("");
+  }
+
+  async function init() {
+    try {
+      const response = await fetch(DATA_URL);
+      if (!response.ok) throw new Error("Could not load trending.json");
+      data = await response.json();
+
+      const updated = data.updated_at || data.last_updated || data.updated || "";
+      $("updated").textContent = updated ? `Last updated: ${updated}` : "Updated daily";
+
+      setupLanguages();
+      render();
+    } catch (error) {
+      $("repositories").innerHTML =
+        '<div class="empty">Dashboard data is not available yet. Please check back after the data file is generated.</div>';
+      $("updated").textContent = "Waiting for data";
+      console.error(error);
+    }
+  }
+
+  document.querySelectorAll(".tab").forEach(button => {
+    button.addEventListener("click", () => {
+      document.querySelectorAll(".tab").forEach(tab => tab.classList.remove("active"));
+      button.classList.add("active");
+      period = button.dataset.period;
+      render();
+    });
+  });
+
+  $("search").addEventListener("input", render);
+  $("language").addEventListener("change", render);
+
+  init();
+</script>
+</body>
+</html>
