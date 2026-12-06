@@ -1,32 +1,44 @@
-🚀 GitHub Trending
-<p align="center">
- <img src="github-trending-banner.png.png" alt="GitHub Trending - Discover, Explore, Build" width="100%">
-</p>
-Discover the projects shaping the future of technology.
+# GitHub Trending
 
-Explore what's trending across GitHub, from AI and machine learning to web development, programming languages, developer tools and open-source innovation.
+Discover what's trending across the world of open source.
 
+GitHub Trending helps developers, students and technology enthusiasts explore popular repositories across AI, programming languages, developer tools and emerging technologies.
 
+**Explore what's trending. Discover useful projects. Find your next inspiration.**
 
+## Live Dashboard
 
+🚀 **[Explore GitHub Trending Dashboard](https://aneelv75.github.io/github-trending/)**
 
+Browse repositories by:
 
-⭐ Enjoy discovering open-source projects? Give this repository a star and help more people find it!
+- **Daily:** Discover projects gaining attention today.
+- **Weekly:** Explore popular projects this week.
+- **Monthly:** Find projects attracting attention over time.
+- **AI Projects:** Discover repositories focused on artificial intelligence.
 
-🌍 What you'll discover
+## Features
 
-🔥 Daily Trending: Projects gaining attention today.
+- Automatically updated trending repository data
+- Daily, weekly and monthly discovery
+- AI-focused repository collection
+- Search and programming language filters
+- Simple, responsive dashboard
+- Open-source and free to explore
 
-📅 Weekly Trending: Popular projects throughout the week.
+## Support the Project
 
-🗓️ Monthly Trending: Projects building momentum over time.
+If you find GitHub Trending useful, please consider giving it a ⭐ star on GitHub. It helps others discover the project and encourages further improvements.
 
-🤖 AI & Developer Tools: Discover AI agents, LLMs, automation and coding tools.
+**[⭐ Star this repository](https://github.com/aneelv75/github-trending)**
 
-💻 All Technologies: Explore projects across programming languages and ecosystems.
+Suggestions, feedback and contributions are welcome!
 
-Automatically updated every day using GitHub Actions and GitHub's public Trending pages.
+---
 
+<!-- TRENDING:START -->
+
+<!-- Keep the automatically generated trending sections below this marker. -->
 <!-- TRENDING:START -->
 
 **Last updated:** 2026-12-06 14:52 UTC
