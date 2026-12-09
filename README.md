@@ -1,40 +1,38 @@
-# GitHub Trending
+# 🚀 GitHub Trending
 
-Discover what's trending across the world of open source.
+Discover open-source projects gaining momentum across GitHub.
 
-GitHub Trending helps developers, students and technology enthusiasts explore popular repositories across AI, programming languages, developer tools and emerging technologies.
+Explore trending repositories across AI, machine learning, developer tools, programming languages, web development and many other technologies.
 
-**Explore what's trending. Discover useful projects. Find your next inspiration.**
+<p align="center">
+  <img src="github-trending-banner.png.png" alt="GitHub Trending" width="100%">
+</p>
 
-## Live Dashboard
+## 🌍 Explore what's trending
 
-🚀 **[Explore GitHub Trending Dashboard](https://aneelv75.github.io/github-trending/)**
+| Category | Discover |
+|---|---|
+| 🔥 Daily | Projects gaining attention today |
+| 📅 Weekly | Popular projects this week |
+| 🗓️ Monthly | Projects building momentum |
+| 🤖 AI & Developer Tools | AI agents, LLMs and automation |
+| 💻 All Technologies | Open-source projects across ecosystems |
 
-Browse repositories by:
+## 📊 Live dashboard
 
-- **Daily:** Discover projects gaining attention today.
-- **Weekly:** Explore popular projects this week.
-- **Monthly:** Find projects attracting attention over time.
-- **AI Projects:** Discover repositories focused on artificial intelligence.
+[Explore the GitHub Trending Dashboard](https://aneelv75.github.io/github-trending/)
 
-## Features
+## ⭐ Support this project
 
-- Automatically updated trending repository data
-- Daily, weekly and monthly discovery
-- AI-focused repository collection
-- Search and programming language filters
-- Simple, responsive dashboard
-- Open-source and free to explore
+If you find this project useful, please give it a star. Your support helps other developers discover it.
 
-## Support the Project
+[![GitHub stars](https://img.shields.io/github/stars/aneelv75/github-trending?style=social)](https://github.com/aneelv75/github-trending)
 
-If you find GitHub Trending useful, please consider giving it a ⭐ star on GitHub. It helps others discover the project and encourages further improvements.
+<!-- TRENDING:START -->
 
-**[⭐ Star this repository](https://github.com/aneelv75/github-trending)**
+[KEEP ALL EXISTING AUTOMATICALLY GENERATED TRENDING CONTENT HERE]
 
-Suggestions, feedback and contributions are welcome!
-
----
+<!-- TRENDING:END -->
 
 <!-- TRENDING:START -->
 
