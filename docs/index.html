@@ -60,6 +60,7 @@
     input { flex: 1; min-width: 200px; }
     select { min-width: 155px; }
     .tabs { display: flex; gap: 8px; margin: 20px 0; flex-wrap: wrap; }
+    [hidden] { display: none !important; }
     .tab {
       cursor: pointer; background: var(--panel); color: var(--muted);
       border: 1px solid var(--border); border-radius: 8px;
@@ -143,6 +144,17 @@
     <button class="tab" data-period="weekly">📅 Weekly</button>
     <button class="tab" data-period="monthly">🗓️ Monthly</button>
     <button class="tab" data-period="ai">🤖 AI & Tools</button>
+    <button class="tab" data-period="popularity">Popularity</button>
+  </div>
+
+  <div class="toolbar" id="popularityToolbar" hidden>
+    <select id="popularityView">
+      <option value="most_starred">Most Starred</option>
+      <option value="most_forked">Most Forked</option>
+      <option value="rising_stars">Rising Stars (7 days)</option>
+      <option value="rising_forks">Rising Forks (7 days)</option>
+      <option value="new_projects">New Projects (30 days)</option>
+    </select>
   </div>
 
   <div class="section-title">
@@ -164,10 +176,14 @@
   const DATA_URL = "./trending.json";
   let data = {};
   let period = "daily";
+  let popularityView = "most_starred";
 
   const $ = id => document.getElementById(id);
 
   function getRepos() {
+    if (period === "popularity") {
+      return (data.popularity || {})[popularityView] || [];
+    }
     const value = data[period];
     if (Array.isArray(value)) return value;
     if (value && Array.isArray(value.repositories)) return value.repositories;
@@ -177,12 +193,16 @@
 
   function normalize(repo) {
     return {
-   name: repo.repo || repo.name || repo.repository || repo.full_name || "Unknown repository",
+      name: repo.repo || repo.name || repo.repository || repo.full_name || "Unknown repository",
       url: repo.url || repo.link || repo.html_url || "#",
       description: repo.description || "No description available.",
       language: repo.language || "Other",
-      stars: repo.stars || repo.stars_today || repo.total_stars || 0,
-  today: repo.today || repo.stars_today || repo.today_stars || repo.period_stars || ""
+      stars: repo.stars ?? repo.stars_today ?? repo.total_stars ?? 0,
+      forks: repo.forks,
+      starGrowth7d: repo.star_growth_7d,
+      forkGrowth7d: repo.fork_growth_7d,
+      createdAt: repo.created_at || "",
+      today: repo.today || repo.stars_today || repo.today_stars || repo.period_stars || ""
     };
   }
 
@@ -194,35 +214,54 @@
   function render() {
     const query = $("search").value.toLowerCase();
     const selectedLanguage = $("language").value;
-    const repos = getRepos().map(normalize).filter(repo => {
+    const sourceRepos = getRepos();
+
+    const repos = sourceRepos.map(normalize).filter(repo => {
       const matchesSearch = [repo.name, repo.description, repo.language]
         .join(" ").toLowerCase().includes(query);
       const matchesLanguage = !selectedLanguage || repo.language === selectedLanguage;
       return matchesSearch && matchesLanguage;
     });
 
-    $("repoCount").textContent = getRepos().length;
+    $("popularityToolbar").hidden = period !== "popularity";
+    $("repoCount").textContent = sourceRepos.length;
     $("resultCount").textContent = `${repos.length} projects`;
-    $("listTitle").textContent = {
-      daily: "🔥 Daily Trending",
-      weekly: "📅 Weekly Trending",
-      monthly: "🗓️ Monthly Trending",
-      ai: "🤖 AI & Developer Tools"
-    }[period];
 
-    $("repositories").innerHTML = repos.length ? repos.map(repo => `
-      <article class="repo">
-        <a class="repo-name" href="${escapeHTML(repo.url)}" target="_blank" rel="noopener">
-          ${escapeHTML(repo.name)}
-        </a>
-        <p>${escapeHTML(repo.description)}</p>
-        <span class="language">${escapeHTML(repo.language)}</span>
-        <div class="repo-meta">
-          <span>⭐ ${escapeHTML(formatStars(repo.stars))} stars</span>
-          ${repo.today ? `<span>↗ ${escapeHTML(String(repo.today))} today</span>` : ""}
-        </div>
-      </article>
-    `).join("") : '<div class="empty">No matching repositories found.</div>';
+    const titles = {
+      daily: "Daily Trending",
+      weekly: "Weekly Trending",
+      monthly: "Monthly Trending",
+      ai: "AI & Developer Tools",
+      popularity: {
+        most_starred: "Most Starred Repositories",
+        most_forked: "Most Forked Repositories",
+        rising_stars: "Rising Stars ? 7 Days",
+        rising_forks: "Rising Forks ? 7 Days",
+        new_projects: "New Projects ? 30 Days"
+      }[popularityView]
+    };
+
+    $("listTitle").textContent = titles[period];
+
+    $("repositories").innerHTML = repos.length ? repos.map(repo => {
+      const growth = [];
+      if (repo.starGrowth7d != null) growth.push(`${repo.starGrowth7d > 0 ? "+" : ""}${formatStars(repo.starGrowth7d)} stars / 7d`);
+      if (repo.forkGrowth7d != null) growth.push(`${repo.forkGrowth7d > 0 ? "+" : ""}${formatStars(repo.forkGrowth7d)} forks / 7d`);
+
+      return `
+        <article class="repo">
+          <a class="repo-name" href="${escapeHTML(repo.url)}" target="_blank" rel="noopener">${escapeHTML(repo.name)}</a>
+          <p>${escapeHTML(repo.description)}</p>
+          <span class="language">${escapeHTML(repo.language)}</span>
+          <div class="repo-meta">
+            <span>? ${escapeHTML(formatStars(repo.stars))} stars</span>
+            ${repo.forks !== undefined ? `<span>${escapeHTML(formatStars(repo.forks))} forks</span>` : ""}
+            ${growth.map(item => `<span>${escapeHTML(item)}</span>`).join("")}
+            ${repo.today ? `<span>${escapeHTML(String(repo.today))} today</span>` : ""}
+            ${repo.createdAt ? `<span>Created ${escapeHTML(repo.createdAt.slice(0, 10))}</span>` : ""}
+          </div>
+        </article>`;
+    }).join("") : '<div class="empty">No matching repositories found.</div>';
   }
 
   function escapeHTML(value) {
@@ -233,10 +272,9 @@
   }
 
   function setupLanguages() {
-    const languages = [...new Set(
-      ["daily", "weekly", "monthly", "ai"]
-        .flatMap(key => (data[key] || []).map(repo => repo.language).filter(Boolean))
-    )].sort();
+    const lists = ["daily", "weekly", "monthly", "ai"].map(key => data[key] || []);
+    Object.values(data.popularity || {}).forEach(list => lists.push(list));
+    const languages = [...new Set(lists.flat().map(repo => repo.language).filter(Boolean))].sort();
 
     $("language").innerHTML = '<option value="">All languages</option>' +
       languages.map(lang => `<option value="${escapeHTML(lang)}">${escapeHTML(lang)}</option>`).join("");
@@ -268,6 +306,11 @@
       period = button.dataset.period;
       render();
     });
+  });
+
+  $("popularityView").addEventListener("change", event => {
+    popularityView = event.target.value;
+    render();
   });
 
   $("search").addEventListener("input", render);
