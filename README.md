@@ -1,31 +1,32 @@
-🚀 GitHub Trending
+# &#x1F680; GitHub Trending
+
+Discover open-source projects gaining momentum across GitHub.
+
+Explore trending repositories across AI, machine learning, developer tools, programming languages, web development and many other technologies.
+
 <p align="center">
- <img src="github-trending-banner.png.png" alt="GitHub Trending - Discover, Explore, Build" width="100%">
+  <img src="github-trending-banner.png.png" alt="GitHub Trending" width="100%">
 </p>
-Discover the projects shaping the future of technology.
 
-Explore what's trending across GitHub, from AI and machine learning to web development, programming languages, developer tools and open-source innovation.
+## &#x1F30D; Explore what's trending
 
+| Category | Discover |
+|---|---|
+| &#x1F525; Daily | Projects gaining attention today |
+| &#x1F4C5; Weekly | Popular repositories this week |
+| &#x1F5D3; Monthly | Projects building momentum |
+| &#x1F916; AI & Developer Tools | AI agents, LLMs and automation |
+| &#x1F4BB; All Technologies | Open-source projects across ecosystems |
 
+## &#x1F4CA; Live dashboard
 
+[Explore the GitHub Trending Dashboard](https://aneelv75.github.io/github-trending/)
 
+## &#x2B50; Support this project
 
+If you find this project useful, please give it a star. Your support helps other developers discover it.
 
-⭐ Enjoy discovering open-source projects? Give this repository a star and help more people find it!
-
-🌍 What you'll discover
-
-🔥 Daily Trending: Projects gaining attention today.
-
-📅 Weekly Trending: Popular projects throughout the week.
-
-🗓️ Monthly Trending: Projects building momentum over time.
-
-🤖 AI & Developer Tools: Discover AI agents, LLMs, automation and coding tools.
-
-💻 All Technologies: Explore projects across programming languages and ecosystems.
-
-Automatically updated every day using GitHub Actions and GitHub's public Trending pages.
+[![GitHub stars](https://img.shields.io/github/stars/aneelv75/github-trending?style=social)](https://github.com/aneelv75/github-trending)
 
 <!-- TRENDING:START -->
 
