@@ -1,0 +1,281 @@
+﻿{
+  "last_reviewed": "2026-12-14",
+  "notice": "Starter directory, not live rankings yet. Free-plan limits, licences and product terms can change. Some free tools require paid hosting, hardware or model API usage. Verify details on official websites.",
+  "tools": [
+    {
+      "name": "Ollama",
+      "category": "AI Models",
+      "access": "Free",
+      "kind": "Local",
+      "open_source": true,
+      "description": "Run language models on your own computer.",
+      "best_for": "Private local AI",
+      "url": "https://ollama.com/",
+      "tags": ["local", "LLM"]
+    },
+    {
+      "name": "LM Studio",
+      "category": "AI Models",
+      "access": "Free",
+      "kind": "Local",
+      "open_source": false,
+      "description": "Discover and run local language models in a desktop app.",
+      "best_for": "A graphical local-model experience",
+      "url": "https://lmstudio.ai/",
+      "tags": ["local", "desktop"]
+    },
+    {
+      "name": "llama.cpp",
+      "category": "AI Models",
+      "access": "Free",
+      "kind": "Open source",
+      "open_source": true,
+      "description": "Efficient local inference for compatible language models.",
+      "best_for": "CPU and GPU inference",
+      "url": "https://github.com/ggml-org/llama.cpp",
+      "tags": ["local", "inference"]
+    },
+    {
+      "name": "Hugging Face",
+      "category": "AI Models",
+      "access": "Free tier",
+      "kind": "Hosted + local",
+      "open_source": true,
+      "description": "Explore machine-learning models, datasets and demos.",
+      "best_for": "Finding models and datasets",
+      "url": "https://huggingface.co/",
+      "tags": ["models", "datasets"]
+    },
+    {
+      "name": "Google AI Studio",
+      "category": "AI Models",
+      "access": "Free tier",
+      "kind": "Cloud",
+      "open_source": false,
+      "description": "Experiment with Gemini models and prototype AI applications.",
+      "best_for": "Quick model experiments",
+      "url": "https://aistudio.google.com/",
+      "tags": ["Gemini", "API"]
+    },
+    {
+      "name": "Continue",
+      "category": "Coding AI",
+      "access": "Free",
+      "kind": "Open source",
+      "open_source": true,
+      "description": "Bring AI coding assistance into your IDE.",
+      "best_for": "Customisable editor assistance",
+      "url": "https://www.continue.dev/",
+      "tags": ["IDE", "coding"]
+    },
+    {
+      "name": "Aider",
+      "category": "Coding AI",
+      "access": "Free",
+      "kind": "Open source",
+      "open_source": true,
+      "description": "AI pair programming in the terminal with Git-aware edits.",
+      "best_for": "Repository-level coding",
+      "url": "https://aider.chat/",
+      "tags": ["terminal", "Git"]
+    },
+    {
+      "name": "Cline",
+      "category": "Coding AI",
+      "access": "Free",
+      "kind": "Open source",
+      "open_source": true,
+      "description": "An agentic coding assistant for Visual Studio Code.",
+      "best_for": "Agent-style coding workflows",
+      "url": "https://github.com/cline/cline",
+      "tags": ["VS Code", "agent"]
+    },
+    {
+      "name": "Gemini Code Assist",
+      "category": "Coding AI",
+      "access": "Free tier",
+      "kind": "Cloud",
+      "open_source": false,
+      "description": "AI coding assistance for supported development environments.",
+      "best_for": "Cloud coding assistance",
+      "url": "https://codeassist.google/",
+      "tags": ["IDE", "Google"]
+    },
+    {
+      "name": "GitHub Copilot",
+      "category": "Coding AI",
+      "access": "Free tier",
+      "kind": "Cloud",
+      "open_source": false,
+      "description": "AI code completion and chat in supported developer tools.",
+      "best_for": "Everyday coding help",
+      "url": "https://github.com/features/copilot",
+      "tags": ["GitHub", "IDE"]
+    },
+    {
+      "name": "Dify",
+      "category": "AI Agents",
+      "access": "Free self-hosted",
+      "kind": "Self-hosted",
+      "open_source": true,
+      "description": "Build LLM applications and agent workflows.",
+      "best_for": "Visual AI application building",
+      "url": "https://dify.ai/",
+      "tags": ["agents", "RAG"]
+    },
+    {
+      "name": "Flowise",
+      "category": "AI Agents",
+      "access": "Free",
+      "kind": "Open source",
+      "open_source": true,
+      "description": "Visual builder for LLM flows and AI agents.",
+      "best_for": "Visual agent prototyping",
+      "url": "https://flowiseai.com/",
+      "tags": ["agents", "visual"]
+    },
+    {
+      "name": "Open WebUI",
+      "category": "AI Agents",
+      "access": "Free",
+      "kind": "Self-hosted",
+      "open_source": true,
+      "description": "A self-hosted interface for local and supported cloud models.",
+      "best_for": "Your own AI chat workspace",
+      "url": "https://openwebui.com/",
+      "tags": ["self-hosted", "chat"]
+    },
+    {
+      "name": "AnythingLLM",
+      "category": "AI Agents",
+      "access": "Free",
+      "kind": "Local + self-hosted",
+      "open_source": true,
+      "description": "Chat with documents and connect language models.",
+      "best_for": "Document Q&A",
+      "url": "https://anythingllm.com/",
+      "tags": ["documents", "RAG"]
+    },
+    {
+      "name": "ComfyUI",
+      "category": "Image & Video",
+      "access": "Free",
+      "kind": "Local",
+      "open_source": true,
+      "description": "Node-based workflows for generative image and media tasks.",
+      "best_for": "Custom image-generation pipelines",
+      "url": "https://www.comfy.org/",
+      "tags": ["images", "workflows"]
+    },
+    {
+      "name": "InvokeAI",
+      "category": "Image & Video",
+      "access": "Free",
+      "kind": "Local",
+      "open_source": true,
+      "description": "A creative interface for generative image workflows.",
+      "best_for": "Local image creation",
+      "url": "https://invoke.ai/",
+      "tags": ["images", "creative"]
+    },
+    {
+      "name": "Stable Diffusion WebUI",
+      "category": "Image & Video",
+      "access": "Free",
+      "kind": "Local",
+      "open_source": true,
+      "description": "A browser interface for running Stable Diffusion locally.",
+      "best_for": "Image generation and extensions",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+      "tags": ["Stable Diffusion", "local"]
+    },
+    {
+      "name": "Whisper",
+      "category": "Audio AI",
+      "access": "Free",
+      "kind": "Open source",
+      "open_source": true,
+      "description": "Speech-recognition models for multilingual transcription.",
+      "best_for": "Speech-to-text",
+      "url": "https://github.com/openai/whisper",
+      "tags": ["transcription", "speech"]
+    },
+    {
+      "name": "whisper.cpp",
+      "category": "Audio AI",
+      "access": "Free",
+      "kind": "Local",
+      "open_source": true,
+      "description": "A C/C++ implementation for running Whisper locally.",
+      "best_for": "Local transcription",
+      "url": "https://github.com/ggml-org/whisper.cpp",
+      "tags": ["transcription", "C++"]
+    },
+    {
+      "name": "Piper",
+      "category": "Audio AI",
+      "access": "Free",
+      "kind": "Local",
+      "open_source": true,
+      "description": "A fast local neural text-to-speech system.",
+      "best_for": "Offline text-to-speech",
+      "url": "https://github.com/rhasspy/piper",
+      "tags": ["voice", "text-to-speech"]
+    },
+    {
+      "name": "n8n",
+      "category": "Automation",
+      "access": "Free self-hosted",
+      "kind": "Self-hosted + cloud",
+      "open_source": false,
+      "description": "Workflow automation with integrations and AI capabilities.",
+      "best_for": "Connecting apps and automating tasks",
+      "url": "https://n8n.io/",
+      "tags": ["automation", "integrations"]
+    },
+    {
+      "name": "Node-RED",
+      "category": "Automation",
+      "access": "Free",
+      "kind": "Self-hosted",
+      "open_source": true,
+      "description": "Flow-based programming for APIs, devices and services.",
+      "best_for": "Lightweight automation",
+      "url": "https://nodered.org/",
+      "tags": ["flows", "APIs"]
+    },
+    {
+      "name": "OpenHands",
+      "category": "AI Agents",
+      "access": "Free software",
+      "kind": "Open source",
+      "open_source": true,
+      "description": "An open platform for AI software-development agents.",
+      "best_for": "Exploring software engineering agents",
+      "url": "https://openhands.dev/",
+      "tags": ["agents", "developer tools"]
+    },
+    {
+      "name": "PydanticAI",
+      "category": "AI Agents",
+      "access": "Free",
+      "kind": "Open source",
+      "open_source": true,
+      "description": "A Python framework for building typed AI agents.",
+      "best_for": "Python agent development",
+      "url": "https://ai.pydantic.dev/",
+      "tags": ["Python", "framework"]
+    },
+    {
+      "name": "Jan",
+      "category": "AI Models",
+      "access": "Free",
+      "kind": "Local",
+      "open_source": true,
+      "description": "A desktop AI assistant that can run models locally.",
+      "best_for": "A local assistant app",
+      "url": "https://jan.ai/",
+      "tags": ["local", "desktop"]
+    }
+  ]
+}
