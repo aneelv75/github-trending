@@ -30,121 +30,131 @@ If you find this project useful, please give it a star. Your support helps other
 
 <!-- TRENDING:START -->
 
-**Last updated:** 2026-12-15 21:45 UTC
+**Last updated:** 2026-12-16 13:30 UTC
 
 ### Trending today - all technologies
 
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** (Python) | Stars: 15,774 | 1,689 stars today
-  Autonomous Hacking Agent for Red Team
-- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** (TypeScript) | Stars: 106,533 | 3,188 stars today
-  Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (Python) | Stars: 272,946 | 671 stars today
-  The agent that grows with you
-- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** (Rust) | Stars: 13,883 | 1,215 stars today
-  Minecraft 26.3 rewritten in Rust.
-- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** (TypeScript) | Stars: 17,235 | 2,655 stars today
-  跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) | Stars: 338,445 | 589 stars today
-  An agentic skills framework & software development methodology that works.
-- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** (JavaScript) | Stars: 41,096 | 970 stars today
-  Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- **[shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)** (Python) | Stars: 49,423 | 109 stars today
-  Kronos: A Foundation Model for the Language of Financial Markets
-- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) | Stars: 348,166 | 904 stars today
-  Skills for Real Engineers. Straight from my .agents directory.
-- **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** (Rust) | Stars: 1,778 | 616 stars today
-  A fast, native Microsoft Teams chat client.
-- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 9,122 | 232 stars today
+- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 9,571 | 621 stars today
   OpenAI Plugins
+- **[danieldaeschle/rusty-teams](https://github.com/danieldaeschle/rusty-teams)** (Rust) | Stars: 2,290 | 830 stars today
+  A fast, native Microsoft Teams chat client.
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** (TypeScript) | Stars: 107,891 | 2,126 stars today
+  Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** (HTML) | Stars: 70,771 | 160 stars today
+  from vibe coding to agentic engineering - practice makes claude perfect
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) | Stars: 349,082 | 1,313 stars today
+  Skills for Real Engineers. Straight from my .agents directory.
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** (Python) | Stars: 17,272 | 2,615 stars today
+  Autonomous Hacking Agent for Red Team
+- **[Zaneris/passenger](https://github.com/Zaneris/passenger)** (C#) | Stars: 1,702 | 521 stars today
+  An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)** (Rust) | Stars: 14,528 | 1,040 stars today
+  Minecraft 26.3 rewritten in Rust.
+- **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** (Python) | Stars: 10,718 | 170 stars today
+  No description provided.
+- **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** (Python) | Stars: 3,305 | 6 stars today
+  Community maintained hardware plugin for vLLM on Huawei Ascend
+- **[aquasecurity/trivy](https://github.com/aquasecurity/trivy)** (Go) | Stars: 40,326 | 77 stars today
+  Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more
+- **[gofiber/fiber](https://github.com/gofiber/fiber)** (Go) | Stars: 40,506 | 27 stars today
+  ⚡️ Express inspired web framework written in Go
 
 ### Trending this week - all technologies
 
-- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** (JavaScript) | Stars: 41,096 | 4,998 stars this week
+- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** (JavaScript) | Stars: 41,605 | 5,826 stars this week
   Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** (Python) | Stars: 15,775 | 4,770 stars this week
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** (Python) | Stars: 17,272 | 5,745 stars this week
   Autonomous Hacking Agent for Red Team
-- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** (Rust) | Stars: 20,441 | 8,440 stars this week
+- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** (TypeScript) | Stars: 18,377 | 11,968 stars this week
+  跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** (Python) | Stars: 25,211 | 5,036 stars this week
+  AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+- **[MiniMax-AI/minimax-code](https://github.com/MiniMax-AI/minimax-code)** (TypeScript) | Stars: 3,657 | 1,218 stars this week
+  MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints
+- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** (Rust) | Stars: 20,920 | 7,804 stars this week
   Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** (Python) | Stars: 25,027 | 5,089 stars this week
-  AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** (TypeScript) | Stars: 94,977 | 3,140 stars this week
+- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** (TypeScript) | Stars: 95,138 | 3,337 stars this week
   Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
-- **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** (TypeScript) | Stars: 9,330 | 3,737 stars this week
+- **[PurpleDoubleD/locally-uncensored](https://github.com/PurpleDoubleD/locally-uncensored)** (TypeScript) | Stars: 9,527 | 3,996 stars this week
   The all-in-one local AI studio for your desktop: chat, image and video generation and a coding agent in one free, open source app. Windows and Linux. No Docker, no terminal, no cloud required.
-- **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** (Python) | Stars: 12,711 | 4,326 stars this week
-  Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
-- **[stablyai/orca](https://github.com/stablyai/orca)** (TypeScript) | Stars: 185,814 | 20,076 stars this week
-  Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- **[jesdga95/basalt](https://github.com/jesdga95/basalt)** (C++) | Stars: 7,375 | 3,262 stars this week
+- **[jesdga95/basalt](https://github.com/jesdga95/basalt)** (C++) | Stars: 7,579 | 2,937 stars this week
   Local inference engine optimized for NVIDIA Blackwell
-- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** (Python) | Stars: 73,669 | 8,313 stars this week
-  Hindsight: Agent Memory That Learns
-- **[unslothai/unsloth](https://github.com/unslothai/unsloth)** (Python) | Stars: 84,196 | 2,133 stars this week
-  Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
-- **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** (Python) | Stars: 1,666 | 412 stars this week
+- **[KKKKhazix/khazix-skills](https://github.com/KKKKhazix/khazix-skills)** (Python) | Stars: 23,929 | 1,038 stars this week
+  数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
+- **[forcedotcom/sf-skills](https://github.com/forcedotcom/sf-skills)** (Python) | Stars: 1,697 | 446 stars this week
   Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (Python) | Stars: 272,946 | 3,465 stars this week
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (Python) | Stars: 273,396 | 3,788 stars this week
   The agent that grows with you
-- **[flectar/mail](https://github.com/flectar/mail)** (Rust) | Stars: 4,767 | 1,889 stars this week
-  Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.
-- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (JavaScript) | Stars: 213,866 | 6,790 stars this week
+- **[stablyai/orca](https://github.com/stablyai/orca)** (TypeScript) | Stars: 187,945 | 19,879 stars this week
+  Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
+- **[hindsightai/hindsight](https://github.com/hindsightai/hindsight)** (Python) | Stars: 73,901 | 8,856 stars this week
+  Hindsight: Agent Memory That Learns
+- **[RinDig/icm-architect](https://github.com/RinDig/icm-architect)** (Python) | Stars: 12,887 | 3,050 stars this week
+  Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one
+- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (JavaScript) | Stars: 214,382 | 6,805 stars this week
   Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- **[Niko1221/Strata](https://github.com/Niko1221/Strata)** (C++) | Stars: 64,188 | 7,858 stars this week
-  Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
-- **[tt-a1i/archify](https://github.com/tt-a1i/archify)** (JavaScript) | Stars: 110,891 | 5,274 stars this week
-  Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 9,571 | 876 stars this week
+  OpenAI Plugins
+- **[ArnasDon/wacrm](https://github.com/ArnasDon/wacrm)** (TypeScript) | Stars: 4,873 | 923 stars this week
+  Self-hostable CRM template for WhatsApp — shared inbox, contacts, sales pipelines, broadcasts, and no-code automations. Fork it, brand it, host it.
 
 ### Trending this month - all technologies
 
-- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** (Go) | Stars: 42,758 | 38,397 stars this month
+- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** (Go) | Stars: 43,541 | 39,085 stars this month
   ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) | Stars: 38,657 | 32,907 stars this month
-  A Claude Code skill bundle for bug hunting and external red-team work - 86 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** (Python) | Stars: 47,276 | 6,743 stars this month
-  Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-- **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** (TypeScript) | Stars: 18,191 | 9,400 stars this month
-  A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** (Python) | Stars: 84,746 | 17,116 stars this month
+- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) | Stars: 38,866 | 33,071 stars this month
+  A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** (Python) | Stars: 84,959 | 17,325 stars this month
   The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) | Stars: 73,874 | 15,006 stars this month
+- **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** (TypeScript) | Stars: 18,247 | 9,279 stars this month
+  A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) | Stars: 74,052 | 15,288 stars this month
   "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** (TypeScript) | Stars: 101,771 | 40,791 stars this month
+- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** (Python) | Stars: 47,358 | 6,804 stars this month
+  Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** (TypeScript) | Stars: 102,481 | 41,116 stars this month
   The best way to control Claude Code, Codex and more from any computer or phone
-- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) | Stars: 25,286 | 8,361 stars this month
+- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) | Stars: 25,519 | 8,931 stars this month
   Cursor plugin specification and official plugins
-- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) | Stars: 77,089 | 11,989 stars this month
-  🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-- **[anthropics/skills](https://github.com/anthropics/skills)** (Python) | Stars: 208,393 | 14,166 stars this month
-  Public repository for Agent Skills
-- **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** (Python) | Stars: 16,977 | 11,181 stars this month
-  Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) | Stars: 338,445 | 24,353 stars this month
-  An agentic skills framework & software development methodology that works.
-- **[stablyai/orca](https://github.com/stablyai/orca)** (TypeScript) | Stars: 185,814 | 58,260 stars this month
+- **[Tencent/LoopForge](https://github.com/Tencent/LoopForge)** (Go) | Stars: 6,737 | 6,191 stars this month
+  Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
+- **[EL4CTEO/blender-skills](https://github.com/EL4CTEO/blender-skills)** (Python) | Stars: 6,485 | 5,051 stars this month
+  Professional Blender 5.3 workflows as Agent Skills for Claude Code, Codex, Gemini CLI, Copilot and Cursor: modeling, UVs, PBR, baking, rigging, animation, export and QA.
+- **[stablyai/orca](https://github.com/stablyai/orca)** (TypeScript) | Stars: 187,945 | 60,391 stars this month
   Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** (Not specified) | Stars: 140,915 | 13,525 stars this month
-  A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-- **[arjun988/blender-skills](https://github.com/arjun988/blender-skills)** (TypeScript) | Stars: 8,086 | 4,896 stars this month
-  94 specialist Blender skills for Cursor, Claude Code, Kiro & Codex -> MCP-powered production pipeline from blockout to engine export.
-- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** (Rust) | Stars: 71,851 | 4,881 stars this month
+- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) | Stars: 77,186 | 12,099 stars this month
+  🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
+- **[anthropics/skills](https://github.com/anthropics/skills)** (Python) | Stars: 208,603 | 13,920 stars this month
+  Public repository for Agent Skills
+- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) | Stars: 338,969 | 24,466 stars this month
+  An agentic skills framework & software development methodology that works.
+- **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** (Python) | Stars: 17,126 | 11,193 stars this month
+  Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
+- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** (Rust) | Stars: 71,942 | 4,997 stars this month
   Truly independent web browser
+- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** (Not specified) | Stars: 141,296 | 13,667 stars this month
+  A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
+- **[MengTo/Skills](https://github.com/MengTo/Skills)** (HTML) | Stars: 10,554 | 2,974 stars this month
+  Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
 
 ### AI, agents & developer tools - today's matches
 
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** (Python) | Stars: 15,774 | 1,689 stars today
-  Autonomous Hacking Agent for Red Team
-- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** (TypeScript) | Stars: 106,533 | 3,188 stars today
-  Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (Python) | Stars: 272,946 | 671 stars today
-  The agent that grows with you
-- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) | Stars: 338,445 | 589 stars today
-  An agentic skills framework & software development methodology that works.
-- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** (JavaScript) | Stars: 41,096 | 970 stars today
-  Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) | Stars: 348,166 | 904 stars today
-  Skills for Real Engineers. Straight from my .agents directory.
-- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 9,122 | 232 stars today
+- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 9,571 | 621 stars today
   OpenAI Plugins
+- **[heygen-com/hyperframes](https://github.com/heygen-com/hyperframes)** (TypeScript) | Stars: 107,891 | 2,126 stars today
+  Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** (HTML) | Stars: 70,771 | 160 stars today
+  from vibe coding to agentic engineering - practice makes claude perfect
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) | Stars: 349,082 | 1,313 stars today
+  Skills for Real Engineers. Straight from my .agents directory.
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** (Python) | Stars: 17,272 | 2,615 stars today
+  Autonomous Hacking Agent for Red Team
+- **[Zaneris/passenger](https://github.com/Zaneris/passenger)** (C#) | Stars: 1,702 | 521 stars today
+  An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.
+- **[jamwithai/production-agentic-rag-course](https://github.com/jamwithai/production-agentic-rag-course)** (Python) | Stars: 10,718 | 170 stars today
+  No description provided.
+- **[vllm-project/vllm-ascend](https://github.com/vllm-project/vllm-ascend)** (Python) | Stars: 3,305 | 6 stars today
+  Community maintained hardware plugin for vLLM on Huawei Ascend
 
 <!-- TRENDING:END -->
 
