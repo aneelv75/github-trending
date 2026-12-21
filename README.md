@@ -30,129 +30,121 @@ If you find this project useful, please give it a star. Your support helps other
 
 <!-- TRENDING:START -->
 
-**Last updated:** 2026-12-20 08:15 UTC
+**Last updated:** 2026-12-21 08:59 UTC
 
 ### Trending today - all technologies
 
-- **[google/GNM](https://github.com/google/GNM)** (Python) | Stars: 3,326 | 351 stars today
+- **[google/GNM](https://github.com/google/GNM)** (Python) | Stars: 4,996 | 1,240 stars today
   An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
-- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** (TypeScript) | Stars: 5,724 | 1,319 stars today
-  Cinematic launch films and motion design from code, directed by your coding agent.
-- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** (Python) | Stars: 52,331 | 91 stars today
-  3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** (JavaScript) | Stars: 560 | 21 stars today
+- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** (JavaScript) | Stars: 1,026 | 327 stars today
   The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) | Stars: 353,303 | 1,170 stars today
-  Skills for Real Engineers. Straight from my .agents directory.
-- **[commaai/openpilot](https://github.com/commaai/openpilot)** (Python) | Stars: 66,288 | 382 stars today
-  openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
-- **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** (Rust) | Stars: 11,251 | 595 stars today
-  Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
-- **[NVIDIA/physicsnemo](https://github.com/NVIDIA/physicsnemo)** (Python) | Stars: 4,216 | 304 stars today
-  PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models
-- **[antirez/ds4](https://github.com/antirez/ds4)** (C) | Stars: 24,923 | 77 stars today
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** (TypeScript) | Stars: 7,642 | 1,369 stars today
+  Cinematic launch films and motion design from code, directed by your coding agent.
+- **[ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)** (TypeScript) | Stars: 23,570 | 57 stars today
+  AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+- **[1jehuang/jcode](https://github.com/1jehuang/jcode)** (Rust) | Stars: 23,241 | 180 stars today
+  High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+- **[antirez/ds4](https://github.com/antirez/ds4)** (C) | Stars: 25,155 | 202 stars today
   DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
-- **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** (Python) | Stars: 15,911 | 299 stars today
-  HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
-- **[seemoo-lab/openhaystack](https://github.com/seemoo-lab/openhaystack)** (Swift) | Stars: 15,081 | 128 stars today
-  Build your own 'AirTags' 🏷 today! Framework for tracking personal Bluetooth devices via Apple's massive Find My network.
-- **[immich-app/immich](https://github.com/immich-app/immich)** (TypeScript) | Stars: 122,513 | 165 stars today
+- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** (Python) | Stars: 53,076 | 613 stars today
+  3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- **[google-research/harness2](https://github.com/google-research/harness2)** (Python) | Stars: 31,349 | 352 stars today
+  No description provided.
+- **[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)** (Python) | Stars: 13,171 | 188 stars today
+  claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
+- **[fastrepl/anarlog](https://github.com/fastrepl/anarlog)** (Rust) | Stars: 12,051 | 533 stars today
+  Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
+- **[immich-app/immich](https://github.com/immich-app/immich)** (TypeScript) | Stars: 123,271 | 682 stars today
   High performance self-hosted photo and video management solution.
-- **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** (Python) | Stars: 7,255 | 464 stars today
-  Skills for the Gemini API, SDK and model/agent interactions
-- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** (Python) | Stars: 40,885 | 78 stars today
-  "Vibe-Trading: Your Personal Trading Agent"
+- **[openhackai/OpenHack](https://github.com/openhackai/OpenHack)** (TypeScript) | Stars: 3,374 | 511 stars today
+  The #1 Open Source Pentest Harness
+- **[debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)** (Python) | Stars: 132,126 | 659 stars today
+  VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.
 
 ### Trending this week - all technologies
 
-- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** (Python) | Stars: 20,706 | 9,188 stars this week
+- **[BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)** (Python) | Stars: 21,333 | 9,491 stars this week
   Autonomous Hacking Agent for Red Team
-- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** (TypeScript) | Stars: 20,578 | 11,441 stars this week
-  跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
-- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 12,324 | 3,634 stars this week
+- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 12,529 | 3,746 stars this week
   OpenAI Plugins
-- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** (JavaScript) | Stars: 42,986 | 5,515 stars this week
-  Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** (HTML) | Stars: 74,162 | 4,166 stars this week
+- **[shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)** (HTML) | Stars: 74,582 | 4,495 stars this week
   from vibe coding to agentic engineering - practice makes claude perfect
-- **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** (Rust) | Stars: 28,083 | 11,610 stars this week
+- **[twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)** (TypeScript) | Stars: 22,494 | 10,070 stars this week
+  跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+- **[Ray-lea/Argus](https://github.com/Ray-lea/Argus)** (Rust) | Stars: 30,071 | 11,319 stars this week
   现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
-- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** (Python) | Stars: 26,148 | 2,531 stars this week
-  AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
-- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** (Rust) | Stars: 23,068 | 4,755 stars this week
-  Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
-- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (Python) | Stars: 274,673 | 3,944 stars this week
-  The agent that grows with you
-- **[shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)** (Python) | Stars: 50,334 | 1,443 stars this week
-  Kronos: A Foundation Model for the Language of Financial Markets
-- **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** (Python) | Stars: 7,255 | 1,508 stars this week
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** (TypeScript) | Stars: 7,642 | 4,287 stars this week
+  Cinematic launch films and motion design from code, directed by your coding agent.
+- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** (JavaScript) | Stars: 43,452 | 4,725 stars this week
+  Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
+- **[abhinavxd/libredesk](https://github.com/abhinavxd/libredesk)** (Go) | Stars: 5,652 | 1,662 stars this week
+  Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.
+- **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** (Python) | Stars: 7,516 | 2,090 stars this week
   Skills for the Gemini API, SDK and model/agent interactions
-- **[zed-industries/gpui](https://github.com/zed-industries/gpui)** (Rust) | Stars: 8,055 | 2,226 stars this week
-  A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
-- **[stablyai/orca](https://github.com/stablyai/orca)** (TypeScript) | Stars: 197,435 | 19,157 stars this week
+- **[magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)** (Rust) | Stars: 23,546 | 4,510 stars this week
+  Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+- **[NousResearch/hermes-agent](https://github.com/NousResearch/hermes-agent)** (Python) | Stars: 275,019 | 3,706 stars this week
+  The agent that grows with you
+- **[langbot-app/LangBot](https://github.com/langbot-app/LangBot)** (Python) | Stars: 26,462 | 1,952 stars this week
+  AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、Knowledge、Plugins / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / Matrix e.g. Integrated with ChatGPT(GPT Astra), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica
+- **[shiyu-coder/Kronos](https://github.com/shiyu-coder/Kronos)** (Python) | Stars: 50,438 | 1,507 stars this week
+  Kronos: A Foundation Model for the Language of Financial Markets
+- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) | Stars: 354,145 | 7,773 stars this week
+  Skills for Real Engineers. Straight from my .agents directory.
+- **[stablyai/orca](https://github.com/stablyai/orca)** (TypeScript) | Stars: 200,553 | 19,558 stars this week
   Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- **[DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail)** (JavaScript) | Stars: 216,825 | 6,668 stars this week
-  Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.
-- **[jesdga95/basalt](https://github.com/jesdga95/basalt)** (C++) | Stars: 8,708 | 2,194 stars this week
-  Local inference engine optimized for NVIDIA Blackwell
-- **[koala73/worldmonitor](https://github.com/koala73/worldmonitor)** (TypeScript) | Stars: 95,794 | 2,563 stars this week
-  Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.
 
 ### Trending this month - all technologies
 
-- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** (Go) | Stars: 47,071 | 36,442 stars this month
+- **[BaaRai/ARTEX](https://github.com/BaaRai/ARTEX)** (Go) | Stars: 48,111 | 34,850 stars this month
   ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.
-- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) | Stars: 39,766 | 28,307 stars this month
-  A Claude Code skill bundle for bug hunting and external red-team work - 87 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
-- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 12,324 | 4,307 stars this month
+- **[elementalsouls/Claude-BugHunter](https://github.com/elementalsouls/Claude-BugHunter)** (Python) | Stars: 40,040 | 26,947 stars this month
+  A Claude Code skill bundle for bug hunting and external red-team work - 88 skills, 17 slash commands, 681 disclosed-report patterns curated across 24 core vulnerability classes, plus enterprise identity + infrastructure attack matrices.
+- **[openai/plugins](https://github.com/openai/plugins)** (JavaScript) | Stars: 12,529 | 4,445 stars this month
   OpenAI Plugins
-- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** (Python) | Stars: 85,975 | 15,712 stars this month
+- **[mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)** (Python) | Stars: 86,300 | 15,273 stars this month
   The #1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
-- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) | Stars: 74,839 | 14,808 stars this month
-  "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
-- **[stablyai/orca](https://github.com/stablyai/orca)** (TypeScript) | Stars: 197,435 | 67,271 stars this month
+- **[stablyai/orca](https://github.com/stablyai/orca)** (TypeScript) | Stars: 200,554 | 68,391 stars this month
   Orca lets you run a fleet of bots with your own subscription (e.g. Claude Code, Grok, Agy, Codex). Available on desktop, mobile and remote runtime.
-- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** (TypeScript) | Stars: 106,043 | 40,427 stars this month
-  The best way to control Claude Code, Codex and more from any computer or phone
-- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** (Python) | Stars: 48,177 | 6,031 stars this month
+- **[p-e-w/heretic](https://github.com/p-e-w/heretic)** (Python) | Stars: 49,100 | 6,220 stars this month
   Training-free language model modification: Remove censorship, suppress slop, reduce sycophancy, and more
-- **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** (TypeScript) | Stars: 18,516 | 8,057 stars this month
-  A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
-- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) | Stars: 26,501 | 9,069 stars this month
+- **[pingdotgg/t3code](https://github.com/pingdotgg/t3code)** (TypeScript) | Stars: 106,996 | 40,056 stars this month
+  The best way to control Claude Code, Codex and more from any computer or phone
+- **[HKUDS/CLI-Anything](https://github.com/HKUDS/CLI-Anything)** (Python) | Stars: 75,070 | 14,224 stars this month
+  "CLI-Anything: Making ALL Software Agent-Native" -- CLI-Hub: https://clianything.cc/
+- **[cursor/plugins](https://github.com/cursor/plugins)** (TypeScript) | Stars: 26,783 | 8,997 stars this month
   Cursor plugin specification and official plugins
-- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** (Not specified) | Stars: 142,998 | 14,999 stars this month
+- **[google-labs-code/stitch-skills](https://github.com/google-labs-code/stitch-skills)** (TypeScript) | Stars: 18,602 | 7,815 stars this month
+  A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
+- **[VoltAgent/awesome-design-md](https://github.com/VoltAgent/awesome-design-md)** (Not specified) | Stars: 143,491 | 15,222 stars this month
   A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.
-- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** (JavaScript) | Stars: 42,986 | 8,666 stars this month
+- **[mksglu/context-mode](https://github.com/mksglu/context-mode)** (JavaScript) | Stars: 43,452 | 8,968 stars this month
   Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.
-- **[anthropics/skills](https://github.com/anthropics/skills)** (Python) | Stars: 209,996 | 12,795 stars this month
+- **[anthropics/skills](https://github.com/anthropics/skills)** (Python) | Stars: 210,365 | 12,753 stars this month
   Public repository for Agent Skills
-- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) | Stars: 341,017 | 21,910 stars this month
+- **[obra/superpowers](https://github.com/obra/superpowers)** (Shell) | Stars: 341,500 | 21,489 stars this month
   An agentic skills framework & software development methodology that works.
-- **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** (Python) | Stars: 17,972 | 9,770 stars this month
-  Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
-- **[MengTo/Skills](https://github.com/MengTo/Skills)** (HTML) | Stars: 11,385 | 3,233 stars this month
+- **[MengTo/Skills](https://github.com/MengTo/Skills)** (HTML) | Stars: 11,875 | 3,700 stars this month
   Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents
-- **[jingyaogong/minimind](https://github.com/jingyaogong/minimind)** (Python) | Stars: 77,558 | 11,171 stars this month
-  🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.
-- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** (Rust) | Stars: 72,392 | 5,425 stars this month
+- **[LadybirdBrowser/ladybird](https://github.com/LadybirdBrowser/ladybird)** (Rust) | Stars: 72,525 | 5,531 stars this month
   Truly independent web browser
+- **[kajisho5/ffmpeg-skill](https://github.com/kajisho5/ffmpeg-skill)** (Python) | Stars: 18,235 | 9,511 stars this month
+  Local video editor for coding agents: 41 FFmpeg tools with a machine-readable contract and an MCP server, for Claude Code, Cursor and Codex. Cut, captions, reframe, loudness, platform exports. No cloud, no API keys.
 
 ### AI, agents & developer tools - today's matches
 
-- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** (TypeScript) | Stars: 5,724 | 1,319 stars today
-  Cinematic launch films and motion design from code, directed by your coding agent.
-- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** (Python) | Stars: 52,331 | 91 stars today
-  3,823+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
-- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** (JavaScript) | Stars: 560 | 21 stars today
+- **[HiveForensics-AI/knolo-core](https://github.com/HiveForensics-AI/knolo-core)** (JavaScript) | Stars: 1,026 | 327 stars today
   The open framework AI agents use to share knowledge with one another. Pack knowledge into a portable, verifiable Knowledge Image, pin it by digest, mount it locally over MCP, and prove what was used. Local-first, deterministic, no vector DB required.
-- **[mattpocock/skills](https://github.com/mattpocock/skills)** (Shell) | Stars: 353,303 | 1,170 stars today
-  Skills for Real Engineers. Straight from my .agents directory.
-- **[0x4m4/hexstrike-ai](https://github.com/0x4m4/hexstrike-ai)** (Python) | Stars: 15,911 | 299 stars today
-  HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability discovery, bug bounty automation, and security research. Seamlessly bridge LLMs with real-world offensive security capabilities.
-- **[google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)** (Python) | Stars: 7,255 | 464 stars today
-  Skills for the Gemini API, SDK and model/agent interactions
-- **[HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)** (Python) | Stars: 40,885 | 78 stars today
-  "Vibe-Trading: Your Personal Trading Agent"
+- **[Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)** (TypeScript) | Stars: 7,642 | 1,369 stars today
+  Cinematic launch films and motion design from code, directed by your coding agent.
+- **[ag-ui-protocol/ag-ui](https://github.com/ag-ui-protocol/ag-ui)** (TypeScript) | Stars: 23,570 | 57 stars today
+  AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
+- **[1jehuang/jcode](https://github.com/1jehuang/jcode)** (Rust) | Stars: 23,241 | 180 stars today
+  High performance coding agent harness written in Rust, built for heavy multi-agent dev workflows
+- **[sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)** (Python) | Stars: 53,076 | 613 stars today
+  3,882+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
+- **[SnailSploit/Claude-Red](https://github.com/SnailSploit/Claude-Red)** (Python) | Stars: 13,171 | 188 stars today
+  claude-red is a curated library of offensive security skills designed for the Claude skills system. Each skill is a structured SKILL.md file that primes Claude with expert-level methodology for a specific attack surface — from SQLi to shellcode, EDR evasion to exploit development.
 
 <!-- TRENDING:END -->
 
