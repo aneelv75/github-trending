@@ -243,19 +243,26 @@
     }
 
     .repo-meta {
-      display: flex;
-      gap: 15px;
-      color: var(--muted);
-      font-size: 12px;
-      margin-top: 17px;
-      flex-wrap: wrap;
-    }
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  color: var(--muted);
+  font-size: 12px;
+  margin-top: 17px;
+  flex-wrap: wrap;
+}
 
-    .empty {
-      color: var(--muted);
-      padding: 30px;
-      text-align: center;
-    }
+.repo-meta span {
+  display: inline-flex;
+  align-items: center;
+  white-space: nowrap;
+}
+
+.empty {
+  color: var(--muted);
+  padding: 30px;
+  text-align: center;
+}
 
     .footer {
       margin-top: 60px;
@@ -631,36 +638,39 @@
                 </span>
 
                 <div class="repo-meta">
+<div class="repo-meta">
 
-                  <span>
-                    ⭐ ${escapeHTML(formatStars(repo.stars))} stars
-                  </span>
+  <span>⭐ ${escapeHTML(formatStars(repo.stars))} stars</span>
 
-                  ${
-                    repo.forks !== undefined
-                      ? `<span>${escapeHTML(formatStars(repo.forks))} forks</span>`
-                      : ""
-                  }
+  ${
+    repo.forks !== undefined
+      ? `<span>🍴 ${escapeHTML(formatStars(repo.forks))} forks</span>`
+      : ""
+  }
 
-                  ${
-                    growth.map(item =>
-                      `<span>${escapeHTML(item)}</span>`
-                    ).join("")
-                  }
+  ${
+    growth.map(item =>
+      `<span>${escapeHTML(item)}</span>`
+    ).join("")
+  }
 
-                  ${
-                    repo.today
-                      ? `<span>${escapeHTML(String(repo.today))} today</span>`
-                      : ""
-                  }
+  ${
+    repo.today
+      ? `<span>📈 ${escapeHTML(
+          /stars?\s*today/i.test(String(repo.today))
+            ? String(repo.today)
+            : `${repo.today} stars today`
+        )}</span>`
+      : ""
+  }
 
-                  ${
-                    repo.createdAt
-                      ? `<span>Created ${escapeHTML(repo.createdAt.slice(0, 10))}</span>`
-                      : ""
-                  }
+  ${
+    repo.createdAt
+      ? `<span>Created ${escapeHTML(repo.createdAt.slice(0, 10))}</span>`
+      : ""
+  }
 
-                </div>
+</div>
               </article>
             `;
 
