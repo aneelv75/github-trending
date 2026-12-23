@@ -1,0 +1,27 @@
+{
+  "updated_at": "2026-12-23T15:41:25+00:00",
+  "snapshots": {
+    "2026-12-23": [
+      "1jehuang/jcode",
+      "alibaba/open-code-review",
+      "deepseek-ai/3fs",
+      "earendil-works/pi",
+      "fastrepl/anarlog",
+      "google-research/harness2",
+      "google/gnm",
+      "google/skills",
+      "hacksider/deep-live-cam",
+      "hkuds/vibe-trading",
+      "jakubantalik/transitions.dev",
+      "leonxlnx/cinetic",
+      "mengto/skills",
+      "nextlevelbuilder/ui-ux-pro-max-skill",
+      "nvidia/garak",
+      "nvidia/noca",
+      "openhackai/openhack",
+      "sickn33/agentic-awesome-skills",
+      "twbs/bootstrap",
+      "vitejs/vite"
+    ]
+  }
+}
