@@ -655,14 +655,9 @@
   }
 
   ${
-    repo.today
-      ? `<span>📈 ${escapeHTML(
-          /stars?\s*today/i.test(String(repo.today))
-            ? String(repo.today)
-            : `${repo.today} stars today`
-        )}</span>`
-      : ""
-  }
+${repo.today
+  ? `<span>📈 ${escapeHTML(String(repo.today).replace(/\s*stars?\s*today\s*$/i, ""))} stars today</span>`
+  : ""}
 
   ${
     repo.createdAt
