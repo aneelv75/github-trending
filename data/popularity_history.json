@@ -8394,6 +8394,16 @@
           "star_growth_7d": null,
           "fork_growth_7d": null
         }
+      "name": "Robin",
+  "category": "AI Agents",
+  "access": "Free",
+  "kind": "Open source",
+  "open_source": true,
+  "description": "A specialised AI-powered dark web OSINT investigation tool. Uses LLMs to refine searches, filter results and prepare investigation summaries. Requires Tor and a configured LLM provider. Hosted model APIs may incur charges; local providers such as Ollama are supported.",
+  "best_for": "Specialised dark web OSINT and cybersecurity investigations, not general-purpose AI assistance",
+  "url": "https://github.com/apurvsinghgautam/robin",
+  "tags": ["OSINT", "cybersecurity", "dark-web", "MCP", "investigation"]
+}
       }
     }
   }
