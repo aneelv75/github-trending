@@ -611,34 +611,33 @@
               );
             }
 
+<div class="repo-meta">
+  <span>⭐ ${escapeHTML(formatStars(repo.stars))} stars</span>
 
-            // NEW badges appear only on the Daily tab.
-            const isNewToday =
-              period === "daily" &&
-              newToday.has(repo.name.toLowerCase());
+  ${
+    repo.forks !== undefined
+      ? `<span>🍴 ${escapeHTML(formatStars(repo.forks))} forks</span>`
+      : ""
+  }
 
-            const badge = isNewToday
-              ? '<span class="new-badge" aria-label="New on today\'s list">NEW</span>'
-              : "";
+  ${
+    growth.map(item =>
+      `<span>${escapeHTML(item)}</span>`
+    ).join("")
+  }
 
+  ${
+    repo.today
+      ? `<span>📈 ${escapeHTML(String(repo.today).replace(/\s*stars?\s*today\s*$/i, ""))} stars today</span>`
+      : ""
+  }
 
-            return `
-              <article class="repo">
-
-                <a
-                  class="repo-name"
-                  href="${escapeHTML(repo.url)}"
-                  target="_blank"
-                  rel="noopener"
-                >
-                  ${escapeHTML(repo.name)}
-                </a>${badge}
-
-                <p>
-                  ${escapeHTML(repo.description)}
-                </p>
-
-                <span class="language">
+  ${
+    repo.createdAt
+      ? `<span>Created ${escapeHTML(repo.createdAt.slice(0, 10))}</span>`
+      : ""
+  }
+</div>
                   ${escapeHTML(repo.language)}
                 </span>
 
