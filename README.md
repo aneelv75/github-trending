@@ -1,9 +1,11 @@
 <div align="center">
-  <img src="github-trending-logo.png"
-       alt="GitHub Trending Logo"
-       width="800">
 
-  <h3>Discover what's rising in open source.</h3>
+<img src="./github-trending-logo.png.png"
+     alt="GitHub Trending Logo"
+     width="800">
+
+<h3>Discover what's rising in open source.</h3>
+
 </div>
 # 🚀 GitHub Trending
 
