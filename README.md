@@ -93,3 +93,9 @@ If this repository helped you find something useful, **[give it a star](https://
 <div align="center">
 
 Maintained by [@aneelv75](https://github.com/aneelv75) · Built for curious developers and open-source explorers.
+
+## 📊 Latest GitHub Trending Repositories
+
+<!-- TRENDING:START -->
+
+<!-- TRENDING:END -->
