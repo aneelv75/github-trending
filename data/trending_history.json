@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T15:41:25+00:00",
+  "updated_at": "2026-12-29T09:40:57+00:00",
   "snapshots": {
     "2026-12-23": [
       "1jehuang/jcode",
@@ -22,6 +22,19 @@
       "sickn33/agentic-awesome-skills",
       "twbs/bootstrap",
       "vitejs/vite"
+    ],
+    "2026-12-29": [
+      "0x0funky/agent-sprite-forge",
+      "bittersecurity/decepticon",
+      "google/or-tools",
+      "lusor-ai/lusor",
+      "nvidia/warp",
+      "opendatalab/mineru",
+      "panniantong/agent-reach",
+      "sergebulaev/linkedin-skills",
+      "thisnick/agent-wechat",
+      "thysrael/horizon",
+      "yushui2022/moltskin-browser"
     ]
   }
 }
