@@ -102,6 +102,7 @@
       display: block;
       font-size: 24px;
       margin-bottom: 5px;
+      overflow-wrap: anywhere;
     }
 
     .stat small {
@@ -145,10 +146,12 @@
 
     input {
       flex: 1 1 240px;
+      min-width: 0;
     }
 
     select {
       flex: 1 1 180px;
+      min-width: 0;
     }
 
     .grid {
@@ -387,10 +390,11 @@
     const statusMessage = document.getElementById("statusMessage");
 
     function formatNumber(value) {
-      const number = Number(
-        String(value || "0").replace(/,/g, "")
-          .match(/\d+/)?.[0] || 0
-      );
+      const match = String(value || "0")
+        .replace(/,/g, "")
+        .match(/\d+/);
+
+      const number = match ? Number(match[0]) : 0;
 
       return number.toLocaleString("en-US");
     }
@@ -421,7 +425,6 @@
       title.className = "repo-name";
       title.textContent = name + " ↗";
 
-      // Only permit links to GitHub repositories.
       if (
         url.startsWith("https://github.com/") &&
         !url.includes('"') &&
@@ -464,7 +467,7 @@
 
       const newRepositories = new Set(
         trendingData.new_today.map(
-          name => String(name).toLowerCase()
+          repoName => String(repoName).toLowerCase()
         )
       );
 
