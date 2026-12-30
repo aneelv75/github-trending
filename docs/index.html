@@ -338,6 +338,13 @@
         📈 Monthly
       </button>
 
+      <button
+        type="button"
+        data-period="security"
+      >
+        🔐 Security &amp; Prompts
+      </button>
+
       <input
         type="search"
         id="searchInput"
@@ -383,6 +390,30 @@
     };
 
     let currentPeriod = "daily";
+
+    const SECURITY_RESOURCES = [
+      {
+        repo: "IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
+        url: "https://github.com/IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
+        description: "A collection of prompts related to ethical hacking and cybersecurity.",
+        language: "Security",
+        stars: "—"
+      },
+      {
+        repo: "GitHub: ChatGPT Prompts topic",
+        url: "https://github.com/topics/chatgpt-prompts",
+        description: "Explore public repositories tagged with the ChatGPT prompts topic.",
+        language: "Prompts",
+        stars: "—"
+      },
+      {
+        repo: "Batlez/ChatGPT-Jailbreak-Pro",
+        url: "https://github.com/Batlez/ChatGPT-Jailbreak-Pro",
+        description: "A public repository focused on jailbreak-style prompt examples. Review content and use responsibly.",
+        language: "Prompts",
+        stars: "—"
+      }
+    ];
 
     const grid = document.getElementById("repositoryGrid");
     const searchInput = document.getElementById("searchInput");
@@ -488,7 +519,10 @@
     function renderRepositories() {
       grid.replaceChildren();
 
-      const repositories = trendingData[currentPeriod] || [];
+      const repositories =
+        currentPeriod === "security"
+          ? SECURITY_RESOURCES
+          : (trendingData[currentPeriod] || []);
 
       const query = searchInput.value.trim().toLowerCase();
       const category = categoryFilter.value;
@@ -509,6 +543,7 @@
         const matchesSearch = searchable.includes(query);
 
         const matchesCategory =
+          currentPeriod === "security" ||
           category === "all" ||
           aiNames.has(String(repo.repo || "").toLowerCase());
 
