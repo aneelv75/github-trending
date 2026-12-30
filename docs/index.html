@@ -1,665 +1,306 @@
+
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>GitHub Trending | Discover What's Rising</title>
-
-  <style>
-    :root {
-      --bg: #0b1220;
-      --card: #142238;
-      --border: #30445f;
-      --text: #eef5ff;
-      --muted: #a9bdd4;
-      --blue: #38bdf8;
-      --purple: #a78bfa;
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: Arial, sans-serif;
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: auto;
-      padding: 24px;
-    }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      flex-wrap: wrap;
-      gap: 16px;
-      margin-bottom: 40px;
-    }
-
-    .brand {
-      color: var(--text);
-      text-decoration: none;
-      font-size: 22px;
-      font-weight: bold;
-    }
-
-    .star-button {
-      padding: 12px 18px;
-      border-radius: 10px;
-      background: var(--blue);
-      color: #07111e;
-      font-weight: bold;
-      text-decoration: none;
-    }
-
-    .hero {
-      padding: 45px 30px;
-      border-radius: 22px;
-      background: linear-gradient(135deg, #152b45, #242047);
-      border: 1px solid var(--border);
-      margin-bottom: 30px;
-    }
-
-    .hero h1 {
-      font-size: clamp(30px, 5vw, 52px);
-      margin: 10px 0;
-    }
-
-    .hero h1 span {
-      color: var(--blue);
-    }
-
-    .hero p {
-      color: var(--muted);
-      line-height: 1.7;
-      max-width: 750px;
-    }
-
-    .stats {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 15px;
-      margin-top: 25px;
-    }
-
-    .stat {
-      background: rgba(11, 18, 32, 0.7);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
-      min-width: 170px;
-    }
-
-    .stat strong {
-      display: block;
-      font-size: 24px;
-      margin-bottom: 5px;
-      overflow-wrap: anywhere;
-    }
-
-    .stat small {
-      color: var(--muted);
-    }
-
-    .controls {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-      margin-bottom: 25px;
-    }
-
-    button,
-    input,
-    select {
-      font: inherit;
-      border-radius: 10px;
-      padding: 12px;
-    }
-
-    button {
-      cursor: pointer;
-      border: 1px solid var(--border);
-      background: var(--card);
-      color: var(--text);
-    }
-
-    button.active {
-      background: var(--blue);
-      color: #07111e;
-      font-weight: bold;
-    }
-
-    input,
-    select {
-      background: var(--card);
-      color: var(--text);
-      border: 1px solid var(--border);
-    }
-
-    input {
-      flex: 1 1 240px;
-      min-width: 0;
-    }
-
-    select {
-      flex: 1 1 180px;
-      min-width: 0;
-    }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(
-        auto-fill,
-        minmax(min(100%, 300px), 1fr)
-      );
-      gap: 18px;
-      margin-top: 20px;
-    }
-
-    .card {
-      background: var(--card);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 22px;
-    }
-
-    .card:hover {
-      border-color: var(--blue);
-    }
-
-    .repo-name {
-      color: var(--blue);
-      font-size: 18px;
-      font-weight: bold;
-      text-decoration: none;
-      overflow-wrap: anywhere;
-    }
-
-    .description {
-      color: var(--muted);
-      font-size: 14px;
-      line-height: 1.6;
-      min-height: 65px;
-    }
-
-    .badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .badge {
-      background: #203752;
-      padding: 7px 10px;
-      border-radius: 7px;
-      font-size: 12px;
-    }
-
-    .growth {
-      color: #75e2bc;
-    }
-
-    .notice {
-      padding: 15px;
-      margin: 20px 0;
-      border-left: 3px solid var(--blue);
-      background: var(--card);
-      color: var(--muted);
-      border-radius: 6px;
-    }
-
-    .empty {
-      padding: 35px;
-      text-align: center;
-      color: var(--muted);
-      border: 1px dashed var(--border);
-      border-radius: 12px;
-    }
-
-    footer {
-      margin-top: 50px;
-      padding: 25px 0;
-      border-top: 1px solid var(--border);
-      text-align: center;
-      color: var(--muted);
-      font-size: 14px;
-    }
-
-    footer a {
-      color: var(--blue);
-    }
-
-    @media (max-width: 600px) {
-      .container {
-        padding: 15px;
-      }
-
-      .hero {
-        padding: 28px 20px;
-      }
-
-      .stat {
-        flex: 1 1 130px;
-      }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Trending | Discover What's Rising</title>
+<style>
+:root {
+  --bg:#0b1220;--card:#142238;--border:#30445f;
+  --text:#eef5ff;--muted:#a9bdd4;--blue:#38bdf8;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,sans-serif}
+.container{max-width:1200px;margin:auto;padding:24px}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:16px;margin-bottom:40px}
+.brand{color:var(--text);text-decoration:none;font-size:22px;font-weight:bold}
+.star-button{padding:12px 18px;border-radius:10px;background:var(--blue);color:#07111e;font-weight:bold;text-decoration:none}
+.hero{padding:45px 30px;border-radius:22px;background:linear-gradient(135deg,#152b45,#242047);border:1px solid var(--border);margin-bottom:30px}
+.hero h1{font-size:clamp(30px,5vw,52px);margin:10px 0}
+.hero h1 span{color:var(--blue)}
+.hero p{color:var(--muted);line-height:1.7;max-width:750px}
+.stats{display:flex;flex-wrap:wrap;gap:15px;margin-top:25px}
+.stat{background:rgba(11,18,32,.7);border:1px solid var(--border);border-radius:12px;padding:18px;min-width:170px}
+.stat strong{display:block;font-size:24px;margin-bottom:5px;overflow-wrap:anywhere}
+.stat small{color:var(--muted)}
+.controls{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:25px}
+button,input,select{font:inherit;border-radius:10px;padding:12px}
+button{cursor:pointer;border:1px solid var(--border);background:var(--card);color:var(--text)}
+button.active{background:var(--blue);color:#07111e;font-weight:bold}
+input,select{background:var(--card);color:var(--text);border:1px solid var(--border)}
+input{flex:1 1 240px;min-width:0}
+select{flex:1 1 180px;min-width:0}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:18px;margin-top:20px}
+.card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px}
+.card:hover{border-color:var(--blue)}
+.repo-name{color:var(--blue);font-size:18px;font-weight:bold;text-decoration:none;overflow-wrap:anywhere}
+.description{color:var(--muted);font-size:14px;line-height:1.6;min-height:65px}
+.badges{display:flex;flex-wrap:wrap;gap:8px}
+.badge{background:#203752;padding:7px 10px;border-radius:7px;font-size:12px}
+.growth{color:#75e2bc}
+.notice{padding:15px;margin:20px 0;border-left:3px solid var(--blue);background:var(--card);color:var(--muted);border-radius:6px}
+.empty{padding:35px;text-align:center;color:var(--muted);border:1px dashed var(--border);border-radius:12px}
+footer{margin-top:50px;padding:25px 0;border-top:1px solid var(--border);text-align:center;color:var(--muted);font-size:14px}
+footer a{color:var(--blue)}
+@media(max-width:600px){.container{padding:15px}.hero{padding:28px 20px}.stat{flex:1 1 130px}}
+</style>
 </head>
-
 <body>
-
-  <div class="container">
-
-    <header>
-      <a
-        class="brand"
-        href="https://github.com/aneelv75/github-trending"
-      >
-        ↗ GitHub Trending
-      </a>
-
-      <a
-        class="star-button"
-        href="https://github.com/aneelv75/github-trending"
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-        ⭐ Star on GitHub
-      </a>
-    </header>
-
-    <section class="hero">
-      <div style="color:#a78bfa;font-weight:bold">
-        OPEN-SOURCE DISCOVERY
-      </div>
-
-      <h1>
-        Discover what's <span>rising.</span>
-      </h1>
-
-      <p>
-        Explore trending GitHub repositories across artificial
-        intelligence, developer tools, programming languages,
-        and open-source technologies.
-      </p>
-
-      <div class="stats">
-
-        <div class="stat">
-          <strong id="projectCount">0</strong>
-          <small>Projects in view</small>
-        </div>
-
-        <div class="stat">
-          <strong id="totalCount">0</strong>
-          <small>Trending entries</small>
-        </div>
-
-        <div class="stat">
-          <strong id="lastUpdated">—</strong>
-          <small>Last updated (UTC)</small>
-        </div>
-
-      </div>
-    </section>
-
-    <div class="notice" id="statusMessage" role="status">
-      Loading the latest GitHub Trending data...
-    </div>
-
-    <div class="controls">
-
-      <button
-        type="button"
-        class="active"
-        data-period="daily"
-      >
-        🔥 Daily
-      </button>
-
-      <button
-        type="button"
-        data-period="weekly"
-      >
-        📅 Weekly
-      </button>
-
-      <button
-        type="button"
-        data-period="monthly"
-      >
-        📈 Monthly
-      </button>
-
-      <button
-        type="button"
-        data-period="security"
-      >
-        🔐 Security &amp; Prompts
-      </button>
-
-      <input
-        type="search"
-        id="searchInput"
-        placeholder="Search repositories..."
-        aria-label="Search repositories"
-      >
-
-      <select id="categoryFilter" aria-label="Filter repositories">
-        <option value="all">All Technologies</option>
-        <option value="ai">AI & Developer Tools</option>
-      </select>
-
-    </div>
-
-    <h2>🚀 Trending Repositories</h2>
-
-    <div id="repositoryGrid" class="grid"></div>
-
-    <footer>
-      Maintained by
-      <a href="https://github.com/aneelv75">@aneelv75</a>
-
-      <br><br>
-
-      GitHub Trending is a snapshot of public repositories,
-      not an endorsement of project quality.
-    </footer>
-
-  </div>
-
-  <script>
-    "use strict";
-
-    const DATA_URL = "./trending.json";
-
-    let trendingData = {
-      daily: [],
-      weekly: [],
-      monthly: [],
-      ai: [],
-      new_today: [],
-      updated_at: ""
-    };
-
-    let currentPeriod = "daily";
-
-    const SECURITY_RESOURCES = [
-      {
-        repo: "IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
-        url: "https://github.com/IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
-        description: "A collection of prompts related to ethical hacking and cybersecurity.",
-        language: "Security",
-        stars: "—"
-      },
-      {
-        repo: "GitHub: ChatGPT Prompts topic",
-        url: "https://github.com/topics/chatgpt-prompts",
-        description: "Explore public repositories tagged with the ChatGPT prompts topic.",
-        language: "Prompts",
-        stars: "—"
-      },
-      {
-        repo: "Batlez/ChatGPT-Jailbreak-Pro",
-        url: "https://github.com/Batlez/ChatGPT-Jailbreak-Pro",
-        description: "A public repository focused on jailbreak-style prompt examples. Review content and use responsibly.",
-        language: "Prompts",
-        stars: "—"
-      }
-    ];
-
-    const grid = document.getElementById("repositoryGrid");
-    const searchInput = document.getElementById("searchInput");
-    const categoryFilter = document.getElementById("categoryFilter");
-    const statusMessage = document.getElementById("statusMessage");
-
-    function formatNumber(value) {
-      const match = String(value || "0")
-        .replace(/,/g, "")
-        .match(/\d+/);
-
-      const number = match ? Number(match[0]) : 0;
-
-      return number.toLocaleString("en-US");
-    }
-
-    function getStarGain(value) {
-      const match = String(value || "")
-        .replace(/,/g, "")
-        .match(/\d+/);
-
-      return match ? Number(match[0]) : null;
-    }
-
-    function createBadge(text, className = "") {
-      const badge = document.createElement("span");
-      badge.className = "badge " + className;
-      badge.textContent = text;
-      return badge;
-    }
-
-    function createRepositoryCard(repo) {
-      const card = document.createElement("article");
-      card.className = "card";
-
-      const name = String(repo.repo || "Unknown");
-      const url = String(repo.url || "");
-
-      const title = document.createElement("a");
-      title.className = "repo-name";
-      title.textContent = name + " ↗";
-
-      if (
-        url.startsWith("https://github.com/") &&
-        !url.includes('"') &&
-        !url.includes("<")
-      ) {
-        title.href = url;
-      } else {
-        title.href = "https://github.com";
-      }
-
-      title.target = "_blank";
-      title.rel = "noopener noreferrer";
-
-      const description = document.createElement("p");
-      description.className = "description";
-      description.textContent =
-        repo.description || "No description provided.";
-
-      const badges = document.createElement("div");
-      badges.className = "badges";
-
-      badges.appendChild(
-        createBadge(repo.language || "Not specified")
-      );
-
-      badges.appendChild(
-        createBadge("⭐ " + formatNumber(repo.stars))
-      );
-
-      const gain = getStarGain(repo.period_stars);
-
-      if (gain !== null) {
-        badges.appendChild(
-          createBadge(
-            "↗ +" + gain.toLocaleString("en-US") + " stars",
-            "growth"
-          )
-        );
-      }
-
-      const newRepositories = new Set(
-        trendingData.new_today.map(
-          repoName => String(repoName).toLowerCase()
-        )
-      );
-
-      if (
-        currentPeriod === "daily" &&
-        newRepositories.has(name.toLowerCase())
-      ) {
-        badges.appendChild(createBadge("🆕 NEW"));
-      }
-
-      card.appendChild(title);
-      card.appendChild(description);
-      card.appendChild(badges);
-
-      return card;
-    }
-
-    function renderRepositories() {
-      grid.replaceChildren();
-
-      const repositories =
-        currentPeriod === "security"
-          ? SECURITY_RESOURCES
-          : (trendingData[currentPeriod] || []);
-
-      const query = searchInput.value.trim().toLowerCase();
-      const category = categoryFilter.value;
-
-      const aiNames = new Set(
-        trendingData.ai.map(
-          repo => String(repo.repo || "").toLowerCase()
-        )
-      );
-
-      const filtered = repositories.filter(repo => {
-        const searchable = [
-          repo.repo,
-          repo.description,
-          repo.language
-        ].join(" ").toLowerCase();
-
-        const matchesSearch = searchable.includes(query);
-
-        const matchesCategory =
-          currentPeriod === "security" ||
-          category === "all" ||
-          aiNames.has(String(repo.repo || "").toLowerCase());
-
-        return matchesSearch && matchesCategory;
-      });
-
-      document.getElementById("projectCount").textContent =
-        filtered.length.toLocaleString("en-US");
-
-      const total =
-        trendingData.daily.length +
-        trendingData.weekly.length +
-        trendingData.monthly.length;
-
-      document.getElementById("totalCount").textContent =
-        total.toLocaleString("en-US");
-
-      if (filtered.length === 0) {
-        const empty = document.createElement("div");
-        empty.className = "empty";
-        empty.textContent =
-          "No repositories found. Try changing your search or filters.";
-
-        grid.appendChild(empty);
-        return;
-      }
-
-      filtered.forEach(repo => {
-        grid.appendChild(createRepositoryCard(repo));
-      });
-    }
-
-    async function loadTrendingData() {
-      try {
-        const response = await fetch(DATA_URL, {
-          cache: "no-store"
-        });
-
-        if (!response.ok) {
-          throw new Error(
-            "Unable to load trending.json (HTTP " +
-            response.status + ")"
-          );
-        }
-
-        const data = await response.json();
-
-        if (
-          !Array.isArray(data.daily) ||
-          !Array.isArray(data.weekly) ||
-          !Array.isArray(data.monthly)
-        ) {
-          throw new Error("Invalid trending.json structure");
-        }
-
-        trendingData = {
-          daily: data.daily,
-          weekly: data.weekly,
-          monthly: data.monthly,
-          ai: Array.isArray(data.ai) ? data.ai : [],
-          new_today: Array.isArray(data.new_today)
-            ? data.new_today
-            : [],
-          updated_at: data.updated_at || "Unknown"
-        };
-
-        document.getElementById("lastUpdated").textContent =
-          trendingData.updated_at;
-
-        statusMessage.textContent =
-          "Showing the latest available GitHub Trending snapshot.";
-
-        renderRepositories();
-
-      } catch (error) {
-        console.error("Dashboard loading error:", error);
-
-        statusMessage.textContent =
-          "Unable to load trending data. Check that " +
-          "docs/trending.json exists and is published.";
-
-        grid.replaceChildren();
-
-        const message = document.createElement("div");
-        message.className = "empty";
-        message.textContent =
-          "Trending data is temporarily unavailable.";
-
-        grid.appendChild(message);
-      }
-    }
-
-    document.querySelectorAll("[data-period]").forEach(button => {
-      button.addEventListener("click", () => {
-        currentPeriod = button.dataset.period;
-
-        document.querySelectorAll("[data-period]").forEach(item => {
-          item.classList.toggle(
-            "active",
-            item === button
-          );
-        });
-
-        renderRepositories();
-      });
-    });
-
-    searchInput.addEventListener("input", renderRepositories);
-
-    categoryFilter.addEventListener(
-      "change",
-      renderRepositories
-    );
-
-    loadTrendingData();
-  </script>
-
+<div class="container">
+<header>
+<a class="brand" href="https://github.com/aneelv75/github-trending">↗ GitHub Trending</a>
+<a class="star-button" href="https://github.com/aneelv75/github-trending" target="_blank" rel="noopener noreferrer">⭐ Star on GitHub</a>
+</header>
+
+<section class="hero">
+<div style="color:#a78bfa;font-weight:bold">OPEN-SOURCE DISCOVERY</div>
+<h1>Discover what's <span>rising.</span></h1>
+<p>Explore trending GitHub repositories across artificial intelligence, developer tools, programming languages, and open-source technologies.</p>
+<div class="stats">
+<div class="stat"><strong id="projectCount">0</strong><small>Projects in view</small></div>
+<div class="stat"><strong id="totalCount">0</strong><small>Trending entries</small></div>
+<div class="stat"><strong id="lastUpdated">—</strong><small>Last updated (UTC)</small></div>
+</div>
+</section>
+
+<div class="notice" id="statusMessage" role="status">Loading the latest GitHub Trending data...</div>
+
+<div class="controls">
+<button type="button" class="active" data-period="daily">🔥 Daily</button>
+<button type="button" data-period="weekly">📅 Weekly</button>
+<button type="button" data-period="monthly">📈 Monthly</button>
+<button type="button" data-period="security">🔐 Security &amp; Prompts</button>
+<input type="search" id="searchInput" placeholder="Search repositories..." aria-label="Search repositories">
+<select id="categoryFilter" aria-label="Filter repositories">
+<option value="all">All Technologies</option>
+<option value="ai">AI &amp; Developer Tools</option>
+</select>
+</div>
+
+<h2 id="sectionTitle">🚀 Trending Repositories</h2>
+<div id="repositoryGrid" class="grid"></div>
+
+<footer>
+Maintained by <a href="https://github.com/aneelv75">@aneelv75</a>
+<br><br>
+GitHub Trending is a snapshot of public repositories, not an endorsement of project quality.
+</footer>
+</div>
+
+<script>
+"use strict";
+
+const DATA_URL="./trending.json";
+
+let trendingData={
+ daily:[],weekly:[],monthly:[],ai:[],new_today:[],updated_at:""
+};
+
+let currentPeriod="daily";
+
+const SECURITY_RESOURCES=[
+ {
+  repo:"IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
+  url:"https://github.com/IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
+  description:"A collection of prompts related to ethical hacking and cybersecurity.",
+  language:"Security",
+  githubRepo:"IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
+  stars:null
+ },
+ {
+  repo:"GitHub: ChatGPT Prompts topic",
+  url:"https://github.com/topics/chatgpt-prompts",
+  description:"Explore public repositories tagged with the ChatGPT prompts topic.",
+  language:"Prompts",
+  githubRepo:null,
+  stars:null
+ },
+ {
+  repo:"Batlez/ChatGPT-Jailbreak-Pro",
+  url:"https://github.com/Batlez/ChatGPT-Jailbreak-Pro",
+  description:"A public repository focused on jailbreak-style prompt examples. Review content and use responsibly.",
+  language:"Prompts",
+  githubRepo:"Batlez/ChatGPT-Jailbreak-Pro",
+  stars:null
+ }
+];
+
+const grid=document.getElementById("repositoryGrid");
+const searchInput=document.getElementById("searchInput");
+const categoryFilter=document.getElementById("categoryFilter");
+const statusMessage=document.getElementById("statusMessage");
+
+function formatNumber(value){
+ const match=String(value||"0").replace(/,/g,"").match(/\d+/);
+ return (match?Number(match[0]):0).toLocaleString("en-US");
+}
+
+function getStarGain(value){
+ const match=String(value||"").replace(/,/g,"").match(/\d+/);
+ return match?Number(match[0]):null;
+}
+
+function createBadge(text,className=""){
+ const badge=document.createElement("span");
+ badge.className="badge "+className;
+ badge.textContent=text;
+ return badge;
+}
+
+function createRepositoryCard(repo){
+ const card=document.createElement("article");
+ card.className="card";
+
+ const name=String(repo.repo||"Unknown");
+ const url=String(repo.url||"");
+
+ const title=document.createElement("a");
+ title.className="repo-name";
+ title.textContent=name+" ↗";
+ title.href=url.startsWith("https://github.com/")?url:"https://github.com";
+ title.target="_blank";
+ title.rel="noopener noreferrer";
+
+ const description=document.createElement("p");
+ description.className="description";
+ description.textContent=repo.description||"No description provided.";
+
+ const badges=document.createElement("div");
+ badges.className="badges";
+ badges.appendChild(createBadge(repo.language||"Not specified"));
+
+ if(Number.isFinite(repo.stars)){
+  badges.appendChild(createBadge("⭐ "+repo.stars.toLocaleString("en-US")));
+ }else if(repo.githubRepo){
+  badges.appendChild(createBadge(repo.starError?"⭐ Count unavailable":"⭐ Loading live stars…"));
+ }else{
+  badges.appendChild(createBadge("Browse topic"));
+ }
+
+ const gain=getStarGain(repo.period_stars);
+ if(gain!==null){
+  badges.appendChild(createBadge("↗ +"+gain.toLocaleString("en-US")+" stars","growth"));
+ }
+
+ const newRepositories=new Set(trendingData.new_today.map(item=>String(item).toLowerCase()));
+ if(currentPeriod==="daily"&&newRepositories.has(name.toLowerCase())){
+  badges.appendChild(createBadge("🆕 NEW"));
+ }
+
+ card.appendChild(title);
+ card.appendChild(description);
+ card.appendChild(badges);
+ return card;
+}
+
+function renderRepositories(){
+ grid.replaceChildren();
+
+ const repositories=currentPeriod==="security"
+  ?SECURITY_RESOURCES
+  :(trendingData[currentPeriod]||[]);
+
+ const query=searchInput.value.trim().toLowerCase();
+ const category=categoryFilter.value;
+
+ const aiNames=new Set(trendingData.ai.map(repo=>String(repo.repo||"").toLowerCase()));
+
+ const filtered=repositories.filter(repo=>{
+  const searchable=[repo.repo,repo.description,repo.language].join(" ").toLowerCase();
+  const matchesSearch=searchable.includes(query);
+  const matchesCategory=currentPeriod==="security"||category==="all"||aiNames.has(String(repo.repo||"").toLowerCase());
+  return matchesSearch&&matchesCategory;
+ });
+
+ document.getElementById("projectCount").textContent=filtered.length.toLocaleString("en-US");
+
+ const total=trendingData.daily.length+trendingData.weekly.length+trendingData.monthly.length;
+ document.getElementById("totalCount").textContent=total.toLocaleString("en-US");
+
+ document.getElementById("sectionTitle").textContent=
+  currentPeriod==="security"?"🔐 Security & AI Prompts":"🚀 Trending Repositories";
+
+ if(filtered.length===0){
+  const empty=document.createElement("div");
+  empty.className="empty";
+  empty.textContent="No repositories found. Try changing your search or filters.";
+  grid.appendChild(empty);
+  return;
+ }
+
+ filtered.forEach(repo=>grid.appendChild(createRepositoryCard(repo)));
+}
+
+async function loadSecurityStarCounts(){
+ await Promise.all(SECURITY_RESOURCES.map(async repo=>{
+  if(!repo.githubRepo)return;
+  try{
+   const response=await fetch("https://api.github.com/repos/"+repo.githubRepo,{
+    headers:{"Accept":"application/vnd.github+json"},
+    cache:"no-store"
+   });
+   if(!response.ok)throw new Error("GitHub API "+response.status);
+   const data=await response.json();
+   repo.stars=Number(data.stargazers_count);
+  }catch(error){
+   repo.stars=null;
+   repo.starError=true;
+  }
+ }));
+ if(currentPeriod==="security")renderRepositories();
+}
+
+async function loadTrendingData(){
+ try{
+  const response=await fetch(DATA_URL,{cache:"no-store"});
+  if(!response.ok)throw new Error("Unable to load trending.json (HTTP "+response.status+")");
+
+  const data=await response.json();
+
+  if(!Array.isArray(data.daily)||!Array.isArray(data.weekly)||!Array.isArray(data.monthly)){
+   throw new Error("Invalid trending.json structure");
+  }
+
+  trendingData={
+   daily:data.daily,
+   weekly:data.weekly,
+   monthly:data.monthly,
+   ai:Array.isArray(data.ai)?data.ai:[],
+   new_today:Array.isArray(data.new_today)?data.new_today:[],
+   updated_at:data.updated_at||"Unknown"
+  };
+
+  document.getElementById("lastUpdated").textContent=trendingData.updated_at;
+  statusMessage.textContent="Showing the latest available GitHub Trending snapshot.";
+  renderRepositories();
+
+ }catch(error){
+  console.error("Dashboard loading error:",error);
+  statusMessage.textContent="Unable to load trending data. Check that docs/trending.json exists and is published.";
+  grid.replaceChildren();
+  const message=document.createElement("div");
+  message.className="empty";
+  message.textContent="Trending data is temporarily unavailable.";
+  grid.appendChild(message);
+ }
+}
+
+document.querySelectorAll("[data-period]").forEach(button=>{
+ button.addEventListener("click",()=>{
+  currentPeriod=button.dataset.period;
+  document.querySelectorAll("[data-period]").forEach(item=>{
+   item.classList.toggle("active",item===button);
+  });
+  renderRepositories();
+ });
+});
+
+searchInput.addEventListener("input",renderRepositories);
+categoryFilter.addEventListener("change",renderRepositories);
+
+loadTrendingData();
+loadSecurityStarCounts();
+</script>
 </body>
 </html>
