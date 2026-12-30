@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:40:57+00:00",
+  "updated_at": "2026-12-30T09:24:18+00:00",
   "snapshots": {
     "2026-12-23": [
       "1jehuang/jcode",
@@ -35,6 +35,19 @@
       "thisnick/agent-wechat",
       "thysrael/horizon",
       "yushui2022/moltskin-browser"
+    ],
+    "2026-12-30": [
+      "0x0funky/agent-sprite-forge",
+      "bittersecurity/decepticon",
+      "heyputer/everything",
+      "infiniflow/ragflow",
+      "mattpocock/skills",
+      "nousresearch/hermes-agent",
+      "panniantong/agent-reach",
+      "pbakaus/impeccable",
+      "shinyobjectz/raea",
+      "thisnick/agent-wechat",
+      "thysrael/horizon"
     ]
   }
 }
