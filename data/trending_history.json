@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T09:24:18+00:00",
+  "updated_at": "2026-12-31T09:29:52+00:00",
   "snapshots": {
     "2026-12-23": [
       "1jehuang/jcode",
@@ -48,6 +48,24 @@
       "shinyobjectz/raea",
       "thisnick/agent-wechat",
       "thysrael/horizon"
+    ],
+    "2026-12-31": [
+      "0x0funky/agent-sprite-forge",
+      "bittersecurity/decepticon",
+      "coreyhaines31/marketingskills",
+      "cursor/plugins",
+      "firecrawl/firecrawl",
+      "infiniflow/ragflow",
+      "mattpocock/skills",
+      "nousresearch/hermes-agent",
+      "obra/superpowers",
+      "openbmb/voxcpm",
+      "opendatalab/mineru",
+      "pbakaus/impeccable",
+      "physicsdolphin/nv-uefi-unlocker",
+      "thisnick/agent-wechat",
+      "togg53192-cmd/jailbreaks",
+      "yushui2022/moltskin-browser"
     ]
   }
 }
