@@ -270,8 +270,7 @@ async function loadTrendingData(){
    updated_at:data.updated_at||"Unknown"
   };
 
-  document.getElementById("lastUpdated").textContent=trendingData.updated_at;
-  statusMessage.textContent="Showing the latest available GitHub Trending snapshot.";
+    statusMessage.textContent="Showing the latest available GitHub Trending snapshot.";
   renderRepositories();
 
  }catch(error){
