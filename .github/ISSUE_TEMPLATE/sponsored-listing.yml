@@ -1,0 +1,81 @@
+
+name: Sponsored Listing Enquiry
+description: Submit your AI tool, developer product, or SaaS for a sponsored listing.
+title: "[Sponsorship] "
+labels: ["sponsorship"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for your interest in sponsoring GitHub Trending.
+        Sponsored placements will be clearly labelled and will not influence organic GitHub rankings.
+
+  - type: input
+    id: company
+    attributes:
+      label: Company / Product Name
+      placeholder: Your company or product name
+    validations:
+      required: true
+
+  - type: input
+    id: website
+    attributes:
+      label: Website URL
+      placeholder: https://example.com
+    validations:
+      required: true
+
+  - type: input
+    id: contact
+    attributes:
+      label: Contact Person
+    validations:
+      required: true
+
+  - type: input
+    id: email
+    attributes:
+      label: Email Address
+      placeholder: name@example.com
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Product Category
+      options:
+        - AI Tool
+        - Developer Tool
+        - SaaS
+        - Open Source
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: listing
+    attributes:
+      label: Preferred Listing
+      options:
+        - Sponsored Listing
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Brief Product Description
+      placeholder: What does your product do?
+    validations:
+      required: true
+
+  - type: input
+    id: budget
+    attributes:
+      label: Monthly Budget
+      placeholder: "e.g. ₹1,000"
+    validations:
+      required: false
+

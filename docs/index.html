@@ -53,6 +53,12 @@
       font-size: 13px;
     }
 
+    .header-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
     .hero { padding: 55px 0 35px; }
 
     .eyebrow {
@@ -258,7 +264,11 @@
 
   <header>
     <a class="brand" href="#">GitHub <span>Trending</span> 🚀</a>
-    <a class="github-link" href="https://github.com/aneelv75/github-trending" target="_blank" rel="noopener">? Star on GitHub</a>
+    <nav class="header-links" aria-label="Main navigation">
+      <a class="github-link" href="ai-hub.html">Explore AI Hub</a>
+      <a class="github-link" href="monetize.html">Earn with this project</a>
+      <a class="github-link" href="https://github.com/aneelv75/github-trending" target="_blank" rel="noopener noreferrer">⭐ Star on GitHub</a>
+    </nav>
   </header>
 
   <section class="hero">
@@ -288,8 +298,9 @@
   <div class="tabs">
     <button class="tab active" data-period="daily">🔥 Daily</button>
     <button class="tab" data-period="weekly">📅 Weekly</button>
-    <button class="tab" data-period="monthly">??? Monthly</button>
+    <button class="tab" data-period="monthly">📈 Monthly</button>
     <button class="tab" data-period="ai">🤖 AI & Tools</button>
+    <button class="tab" data-period="security">🛡️ Security & Prompts</button>
     <button class="tab" data-period="popularity">Popularity</button>
   </div>
 
@@ -316,6 +327,8 @@
     <p>Built for developers and open-source explorers.</p>
     <p>Data sourced from GitHub Trending. This is an independent community project.</p>
     <p><a href="https://github.com/aneelv75/github-trending">View source code on GitHub</a></p>
+    <p>Maintained by <a href="https://github.com/aneelv75">@aneelv75</a> · <a href="monetize.html">Earn with this project</a></p>
+    <p>GitHub Trending is a snapshot of public repositories, not an endorsement of project quality.</p>
   </footer>
 
 </div>
@@ -326,9 +339,32 @@
   let period = "daily";
   let popularityView = "most_starred";
 
+  const SECURITY_RESOURCES = [
+    {
+      repo: "IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
+      url: "https://github.com/IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
+      description: "A collection of prompts related to ethical hacking and cybersecurity.",
+      language: "Security"
+    },
+    {
+      repo: "GitHub: ChatGPT Prompts topic",
+      url: "https://github.com/topics/chatgpt-prompts",
+      description: "Explore public repositories tagged with the ChatGPT prompts topic.",
+      language: "Prompts"
+    },
+    {
+      repo: "Batlez/ChatGPT-Jailbreak-Pro",
+      url: "https://github.com/Batlez/ChatGPT-Jailbreak-Pro",
+      description: "A public repository focused on jailbreak-style prompt examples. Review content and use responsibly.",
+      language: "Prompts"
+    }
+  ];
+
   const $ = id => document.getElementById(id);
 
   function getRepos() {
+    if (period === "security") return SECURITY_RESOURCES;
+
     if (period === "popularity") {
       return (data.popularity || {})[popularityView] || [];
     }
@@ -435,6 +471,7 @@
       weekly: "Weekly Trending",
       monthly: "Monthly Trending",
       ai: "AI & Developer Tools",
+      security: "Security & AI Prompts",
       popularity: {
         most_starred: "Most Starred Repositories",
         most_forked: "Most Forked Repositories",
