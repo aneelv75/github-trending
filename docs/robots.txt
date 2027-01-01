@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aneelv75.github.io/github-trending/sitemap.xml
