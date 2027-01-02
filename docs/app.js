@@ -276,6 +276,9 @@ function normalizeItem(raw, defaultPeriodLabel = null) {
     ? raw.topics.map((t) => String(t).trim()).filter(Boolean)
     : [];
 
+  const rawLicense = raw.license ? String(raw.license).trim() : "";
+  const license = rawLicense && rawLicense.toUpperCase() !== "NOASSERTION" ? rawLicense : null;
+
   return {
     id,
     name: fullName,
@@ -283,6 +286,7 @@ function normalizeItem(raw, defaultPeriodLabel = null) {
     description: String(raw.description || "No description provided.").trim(),
     language,
     languageColor: raw.language_color || raw.languageColor || null,
+    license,
     stars: isTopic ? null : stars,
     forks: isTopic ? null : forks,
     gain: isTopic ? null : (gain && gain > 0 ? gain : null),
@@ -555,9 +559,13 @@ function renderCard(item, index) {
   const isNew = state.newToday.has(item.id) && (state.tab === "daily" || state.tab === "ai");
   const langColor = item.languageColor || LANGUAGE_COLORS[item.language] || "#8b99ad";
 
-  const footerLeft = item.language
+  const langBadge = item.language
     ? `<span class="lang-badge"><span class="lang-dot" style="background:${langColor}" aria-hidden="true"></span>${escapeHtml(item.language)}</span>`
     : `<span class="type-badge">${item.kind === "topic" ? "Topic directory" : "Curated link"}</span>`;
+  const licenseBadge = item.license
+    ? `<span class="license-badge" title="License: ${escapeHtml(item.license)}">${escapeHtml(item.license)}</span>`
+    : "";
+  const footerLeft = `<div class="footer-left">${langBadge}${licenseBadge}</div>`;
 
   const metricParts = [];
   if (item.stars != null) {
@@ -665,10 +673,69 @@ function renderEmptyState() {
   `;
 }
 
+function syncUrlParams() {
+  try {
+    const params = new URLSearchParams();
+    if (state.tab !== "daily") params.set("tab", state.tab);
+    if (state.tab === "popularity" && state.popularityView !== "most_starred") {
+      params.set("pop", state.popularityView);
+    }
+    if (state.language !== "all") params.set("lang", state.language);
+    if (state.sort !== "gain") params.set("sort", state.sort);
+    if (state.search.trim()) params.set("q", state.search.trim());
+    if (state.view !== "grid") params.set("view", state.view);
+
+    const qs = params.toString();
+    const nextUrl = qs ? `${window.location.pathname}?${qs}` : window.location.pathname;
+    window.history.replaceState(null, "", nextUrl);
+  } catch {
+    // Ignore history API restrictions (e.g., file://)
+  }
+}
+
+function applyUrlParams() {
+  try {
+    const params = new URLSearchParams(window.location.search);
+    const validTabs = ["daily", "weekly", "monthly", "popularity", "ai", "security", "saved"];
+    const validSorts = ["gain", "stars", "forks", "name"];
+    const validPops = Object.keys(POPULARITY_TITLES);
+
+    const tab = params.get("tab");
+    if (tab && validTabs.includes(tab)) state.tab = tab;
+
+    const pop = params.get("pop");
+    if (pop && validPops.includes(pop)) {
+      state.popularityView = pop;
+      if (els.popularityView) els.popularityView.value = pop;
+    }
+
+    const lang = params.get("lang");
+    if (lang) state.language = lang;
+
+    const sort = params.get("sort");
+    if (sort && validSorts.includes(sort)) {
+      state.sort = sort;
+      if (els.sortSelect) els.sortSelect.value = sort;
+    }
+
+    const q = params.get("q");
+    if (q) {
+      state.search = q;
+      if (els.searchInput) els.searchInput.value = q;
+    }
+
+    const view = params.get("view");
+    if (view === "grid" || view === "list") state.view = view;
+  } catch {
+    // Ignore invalid URLs
+  }
+}
+
 function render() {
   const dataset = getActiveDataset();
   populateLanguageSelect(dataset);
   const items = filterAndSort(dataset);
+  syncUrlParams();
 
   if (els.popularityViewWrap) {
     els.popularityViewWrap.hidden = state.tab !== "popularity";
@@ -910,6 +977,7 @@ async function init() {
       'Showing offline fallback snapshot · Serve with <code>trending.json</code> for live data.';
   }
 
+  applyUrlParams();
   bindEvents();
   render();
 }
