@@ -166,6 +166,7 @@ const els = {
   viewList: document.getElementById("viewList"),
   resultsTitle: document.getElementById("resultsTitle"),
   resultCount: document.getElementById("resultCount"),
+  copyTopBtn: document.getElementById("copyTopBtn"),
   activeFilters: document.getElementById("activeFilters"),
   repoContainer: document.getElementById("repoContainer"),
   statShown: document.getElementById("statShown"),
@@ -862,6 +863,29 @@ function bindEvents() {
     const current = document.documentElement.getAttribute("data-theme") || "dark";
     applyTheme(current === "dark" ? "light" : "dark");
   });
+
+  if (els.copyTopBtn) {
+    els.copyTopBtn.addEventListener("click", async () => {
+      const items = filterAndSort(getActiveDataset()).slice(0, 5);
+      if (items.length === 0) {
+        showToast("Nothing to copy yet");
+        return;
+      }
+      const title = els.resultsTitle.textContent || "GitHub Trending";
+      const lines = items.map((item, idx) => {
+        const gainPart = item.gain != null && item.periodLabel ? ` (+${formatNumber(item.gain)} ${item.periodLabel})` : "";
+        const starPart = item.stars != null ? ` · ${formatCompact(item.stars)}★` : "";
+        return `${idx + 1}. ${item.name}${starPart}${gainPart} — ${item.url}`;
+      });
+      const text = `🚀 Top ${items.length} — ${title}\n\n${lines.join("\n")}\n\nExplore more: ${window.location.href}`;
+      try {
+        await navigator.clipboard.writeText(text);
+        showToast(`Copied Top ${items.length} to clipboard`);
+      } catch {
+        showToast("Could not copy to clipboard");
+      }
+    });
+  }
 
   document.addEventListener("click", (event) => {
     const saveBtn = event.target.closest("[data-save]");

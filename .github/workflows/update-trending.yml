@@ -44,6 +44,7 @@ jobs:
 
           git add README.md
           git add docs/trending.json
+          git add docs/feed.xml
           git add data/trending_history.json
           git add data/popularity_history.json
 

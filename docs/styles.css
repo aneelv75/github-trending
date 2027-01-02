@@ -568,9 +568,39 @@ body {
 
 .results-title-row {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
+  flex-wrap: wrap;
+}
+
+.results-title-group {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 10px;
+}
+
+.share-top-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 11px;
+  border-radius: 7px;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--text-secondary);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: color 0.15s ease, border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.share-top-btn:hover {
+  color: var(--text);
+  border-color: var(--border-hover);
+  background: var(--surface-elevated);
 }
 
 .results-title-row h2 {

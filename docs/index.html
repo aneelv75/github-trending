@@ -13,6 +13,7 @@
 
   <!-- Canonical -->
   <link rel="canonical" href="https://aneelv75.github.io/github-trending/" />
+  <link rel="alternate" type="application/rss+xml" title="GitHub Trending RSS Feed" href="https://aneelv75.github.io/github-trending/feed.xml" />
 
   <!-- Open Graph -->
   <meta property="og:type" content="website" />
@@ -272,8 +273,17 @@
     <section id="results" class="results-section" aria-live="polite" aria-labelledby="resultsTitle">
       <div class="results-header">
         <div class="results-title-row">
-          <h2 id="resultsTitle">Daily Trending</h2>
-          <span class="result-count" id="resultCount">Loading…</span>
+          <div class="results-title-group">
+            <h2 id="resultsTitle">Daily Trending</h2>
+            <span class="result-count" id="resultCount">Loading…</span>
+          </div>
+          <button type="button" class="share-top-btn" id="copyTopBtn" title="Copy a ready-to-share Top 5 summary">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="9" y="9" width="13" height="13" rx="2" ry="2"></rect>
+              <path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"></path>
+            </svg>
+            <span>Copy Top 5</span>
+          </button>
         </div>
         <div class="active-filters" id="activeFilters" hidden></div>
       </div>
@@ -301,6 +311,7 @@
         <a href="ai-directory.html">AI Directory</a>
         <a href="rising-repos-guide.html">Rising Repos Guide</a>
         <a href="monetize.html">Sponsorship</a>
+        <a href="feed.xml">RSS Feed</a>
         <a href="https://github.com/aneelv75/github-trending" target="_blank" rel="noopener noreferrer">GitHub</a>
       </nav>
     </div>
