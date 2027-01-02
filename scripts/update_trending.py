@@ -1,9 +1,17 @@
 #!/usr/bin/env python3
-"""Scrape GitHub Trending (daily/weekly/monthly) and write dashboard + README."""
+"""Scrape GitHub Trending (daily/weekly/monthly) and write dashboard + README.
+
+Improvements over original script:
+- Retry with backoff on transient HTTP errors when fetching GitHub Trending
+- Stores missing language as None (no "Not specified" pill clutter)
+- Sorts each trending list by period star gain descending (consistent ranking)
+- Preserves existing topics if available in prior run
+"""
 
 import json
 import re
 import sys
+import time
 import traceback
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -24,13 +32,12 @@ START = "<!-- TRENDING:START -->"
 END = "<!-- TRENDING:END -->"
 
 HISTORY_DAYS = 30
+MAX_RETRIES = 3
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 GitHub-Trending-Tracker/1.0"
+    "User-Agent": "Mozilla/5.0 GitHub-Trending-Tracker/2.0"
 }
 
-# Fallback language colors (GitHub Linguist values) for when the
-# trending page does not render a .repo-language-color span.
 LANGUAGE_COLORS = {
     "python": "#3572A5",
     "typescript": "#3178C6",
@@ -99,7 +106,8 @@ def parse_number(text):
 
 
 def language_color_for(language, row):
-    """Prefer the inline color span; fall back to the static map."""
+    if not language:
+        return None
     span = row.select_one(".repo-language-color")
     if span:
         style = span.get("style", "")
@@ -109,16 +117,31 @@ def language_color_for(language, row):
     return LANGUAGE_COLORS.get(language.lower(), LANGUAGE_COLORS["other"])
 
 
+def fetch_with_retry(url):
+    last_exc = None
+    for attempt in range(1, MAX_RETRIES + 1):
+        try:
+            response = requests.get(url, headers=HEADERS, timeout=40)
+            response.raise_for_status()
+            return response.text
+        except requests.RequestException as exc:
+            last_exc = exc
+            if attempt < MAX_RETRIES:
+                wait_s = attempt * 3
+                print(f"Attempt {attempt} failed ({exc}); retrying in {wait_s}s...", flush=True)
+                time.sleep(wait_s)
+    raise last_exc
+
+
 def parse_page(period):
     url = "https://github.com/trending"
     if period != "daily":
         url += f"?since={quote(period)}"
 
     print(f"Fetching {period}...", flush=True)
-    response = requests.get(url, headers=HEADERS, timeout=40)
-    response.raise_for_status()
+    html = fetch_with_retry(url)
 
-    soup = BeautifulSoup(response.text, "html.parser")
+    soup = BeautifulSoup(html, "html.parser")
     rows = soup.select("article.Box-row")
     repositories = []
 
@@ -132,9 +155,8 @@ def parse_page(period):
 
         repo_name = href.strip("/")
         description = element_text(row.select_one("p"), "No description provided.")
-        language = element_text(
-            row.select_one('[itemprop="programmingLanguage"]'), "Not specified"
-        )
+        raw_language = element_text(row.select_one('[itemprop="programmingLanguage"]'), "")
+        language = raw_language or None
 
         star_link = row.select_one('a[href$="/stargazers"]')
         fork_link = row.select_one('a[href$="/forks"]')
@@ -165,6 +187,8 @@ def parse_page(period):
             "GitHub may have changed its Trending page."
         )
 
+    # Sort consistently by period star gain descending, then total stars descending
+    repositories.sort(key=lambda r: (r["period_stars"], r["stars"]), reverse=True)
     print(f"Found {len(repositories)} repositories for {period}.")
     return repositories
 
@@ -173,7 +197,7 @@ def is_ai_repository(repo):
     searchable = " ".join([
         repo.get("repo", ""),
         repo.get("description", ""),
-        repo.get("language", ""),
+        repo.get("language") or "",
     ]).lower()
     return any(keyword in searchable for keyword in AI_KEYWORDS)
 
@@ -245,11 +269,6 @@ def update_history(today, repositories):
         ) + "\n",
         encoding="utf-8",
     )
-
-    if yesterday_ids:
-        print(f"New repositories compared with yesterday: {len(new_today)}")
-    else:
-        print("Yesterday's snapshot is missing. NEW badges suppressed for this run.")
     return new_today
 
 
@@ -259,7 +278,7 @@ def section(title, repositories):
         name = repo.get("repo", "Unknown")
         url = repo.get("url", "#")
         description = repo.get("description", "No description provided.")
-        language = repo.get("language", "Not specified")
+        language = repo.get("language") or "Unknown"
         stars = repo.get("stars", 0)
         period_text = repo.get("period_stars_text", "")
 
@@ -313,6 +332,14 @@ def main():
 
     DOCS.mkdir(parents=True, exist_ok=True)
 
+    # Preserve existing popularity block until update_popularity.py runs
+    previous = {}
+    if DATA_FILE.exists():
+        try:
+            previous = json.loads(DATA_FILE.read_text(encoding="utf-8"))
+        except (json.JSONDecodeError, OSError):
+            previous = {}
+
     dashboard_data = {
         "updated_at": updated_at,
         "daily": daily,
@@ -321,6 +348,9 @@ def main():
         "ai": ai_repositories,
         "new_today": new_today,
     }
+    if "popularity" in previous:
+        dashboard_data["popularity_updated_at"] = previous.get("popularity_updated_at")
+        dashboard_data["popularity"] = previous["popularity"]
 
     DATA_FILE.write_text(
         json.dumps(dashboard_data, indent=2, ensure_ascii=False) + "\n",

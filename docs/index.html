@@ -1,262 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0d1117">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
   <title>GitHub Trending | Discover Open Source</title>
-  <meta name="description" content="Discover trending GitHub repositories across AI, programming languages and developer tools. Updated daily.">
-
-  <style>
-    :root {
-      color-scheme: dark;
-      --bg: #0d1117;
-      --panel: #161b22;
-      --border: #30363d;
-      --text: #e6edf3;
-      --muted: #8b949e;
-      --green: #3fb950;
-      --blue: #58a6ff;
-    }
-
-    * { box-sizing: border-box; }
-
-    body {
-      margin: 0;
-      background: var(--bg);
-      color: var(--text);
-      font-family: Inter, system-ui, -apple-system, sans-serif;
-    }
-
-    a { color: inherit; text-decoration: none; }
-
-    .container { max-width: 1120px; margin: auto; padding: 24px; }
-
-    header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-      padding: 16px 0;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .brand { font-size: 21px; font-weight: 800; }
-    .brand span { color: var(--green); }
-
-    .github-link {
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 9px 14px;
-      font-size: 13px;
-    }
-
-    .header-links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .hero { padding: 55px 0 35px; }
-
-    .eyebrow {
-      color: var(--green);
-      font-weight: 700;
-      font-size: 12px;
-      letter-spacing: 2px;
-    }
-
-    h1 {
-      font-size: clamp(34px, 6vw, 56px);
-      line-height: 1.1;
-      margin: 14px 0;
-    }
-
-    .hero p {
-      color: var(--muted);
-      max-width: 650px;
-      line-height: 1.7;
-    }
-
-    .stats {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 25px;
-    }
-
-    .stat {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 10px;
-      padding: 13px 17px;
-      min-width: 125px;
-    }
-
-    .stat strong { display: block; font-size: 19px; }
-    .stat small { color: var(--muted); }
-
-    .toolbar {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin: 25px 0 15px;
-    }
-
-    input, select {
-      background: var(--panel);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 12px;
-      font-size: 14px;
-      outline: none;
-    }
-
-    input { flex: 1; min-width: 200px; }
-    select { min-width: 155px; }
-
-    .tabs {
-      display: flex;
-      gap: 8px;
-      margin: 20px 0;
-      flex-wrap: wrap;
-    }
-
-    [hidden] { display: none !important; }
-
-    .tab {
-      cursor: pointer;
-      background: var(--panel);
-      color: var(--muted);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      padding: 10px 17px;
-      font-size: 14px;
-    }
-
-    .tab.active { color: var(--text); border-color: var(--green); }
-
-    .section-title {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 10px;
-      margin: 30px 0 15px;
-    }
-
-    .section-title h2 { font-size: 20px; }
-    .section-title span { color: var(--muted); font-size: 12px; }
-
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
-      gap: 15px;
-    }
-
-    .repo {
-      background: var(--panel);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 18px;
-      transition: border-color .2s, transform .2s;
-    }
-
-    .repo:hover {
-      border-color: var(--blue);
-      transform: translateY(-2px);
-    }
-
-    .repo-name {
-      color: var(--blue);
-      font-weight: 700;
-      font-size: 16px;
-    }
-
-    .repo p {
-      color: var(--muted);
-      font-size: 13px;
-      line-height: 1.6;
-      min-height: 42px;
-    }
-
-    .language {
-      display: inline-block;
-      color: var(--green);
-      font-size: 12px;
-      background: #183323;
-      padding: 4px 8px;
-      border-radius: 20px;
-    }
-
-    .repo-meta {
-      display: flex;
-      gap: 15px;
-      color: var(--muted);
-      font-size: 12px;
-      margin-top: 17px;
-      flex-wrap: wrap;
-    }
-
-    /* Platform compatibility */
-    .compatibility {
-      margin-top: 15px;
-      padding: 12px;
-      border: 1px solid var(--border);
-      border-radius: 8px;
-      background: #0d1117;
-    }
-
-    .compatibility-title {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--green);
-      margin-bottom: 8px;
-    }
-
-    .compatibility p {
-      min-height: 0;
-      margin: 6px 0;
-      font-size: 12px;
-      color: var(--muted);
-    }
-
-    .compatibility strong { color: var(--text); }
-
-    .compatibility a {
-      display: inline-block;
-      margin-top: 9px;
-      color: var(--blue);
-      font-size: 12px;
-      font-weight: 600;
-    }
-
-    .empty {
-      color: var(--muted);
-      padding: 30px;
-      text-align: center;
-    }
-
-    .footer {
-      margin-top: 60px;
-      padding: 25px 0;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 13px;
-      text-align: center;
-      line-height: 1.8;
-    }
-
-    .footer a { color: var(--blue); }
-
-    @media(max-width: 600px) {
-      .container { padding: 16px; }
-      .hero { padding-top: 35px; }
-      .stat { flex: 1; }
-    }
-  </style>
-<meta name="google-site-verification" content="2pjNuM4PN2q8JxjNJ06kSGifCEwWOJsah--Df9_G-UM" />
+  <meta
+    name="description"
+    content="Discover trending GitHub repositories across AI, programming languages and developer tools. Updated daily."
+  />
+  <meta name="google-site-verification" content="2pjNuM4PN2q8JxjNJ06kSGifCEwWOJsah--Df9_G-UM" />
 
   <!-- Canonical -->
   <link rel="canonical" href="https://aneelv75.github.io/github-trending/" />
@@ -267,11 +20,12 @@
   <meta property="og:title" content="GitHub Trending | Discover Open Source" />
   <meta property="og:description" content="Discover trending GitHub repositories across AI, programming languages and developer tools. Updated daily." />
   <meta property="og:url" content="https://aneelv75.github.io/github-trending/" />
-<meta property="og:image" content="https://aneelv75.github.io/github-trending/og-image.png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
+  <meta property="og:image" content="https://aneelv75.github.io/github-trending/og-image.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
   <!-- Twitter Card -->
- <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="GitHub Trending | Discover Open Source" />
   <meta name="twitter:description" content="Discover trending GitHub repositories across AI, programming languages and developer tools. Updated daily." />
 
@@ -285,344 +39,275 @@
     "description": "Discover trending GitHub repositories across AI, programming languages and developer tools. Updated daily."
   }
   </script>
+
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0f14'/%3E%3Cpath d='M7 22l6-7 4 4 8-10' fill='none' stroke='%233fb950' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='9' r='2.5' fill='%236cb6ff'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
-
 <body>
-<div class="container">
+  <a class="skip-link" href="#results">Skip to repositories</a>
 
-  <header>
-    <a class="brand" href="#">GitHub <span>Trending</span> 🚀</a>
-    <nav class="header-links" aria-label="Main navigation">
-      <a class="github-link" href="ai-hub.html">Explore AI Hub</a>
-      <a class="github-link" href="monetize.html">Earn with this project</a>
-      <a class="github-link" href="https://github.com/aneelv75/github-trending" target="_blank" rel="noopener noreferrer">⭐ Star on GitHub</a>
-    </nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html" id="top">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+            <polyline points="16 7 22 7 22 13"></polyline>
+          </svg>
+        </span>
+        <span class="brand-text">GitHub Trending</span>
+      </a>
+
+      <nav class="header-nav" aria-label="Main navigation">
+        <a class="nav-link" href="ai-hub.html">AI Hub</a>
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Switch to light theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+        <a
+          class="btn-primary"
+          href="https://github.com/aneelv75/github-trending"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Star on GitHub"
+          title="Star on GitHub"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .587l3.668 7.568 8.332 1.151-6.064 5.828 1.48 8.279L12 19.446l-7.417 3.967 1.481-8.279L0 9.306l8.332-1.151z"></path>
+          </svg>
+          <span>Star on GitHub</span>
+        </a>
+      </nav>
+    </div>
   </header>
 
-  <section class="hero">
-    <div class="eyebrow">DISCOVER • EXPLORE • BUILD</div>
-    <h1>Discover what's<br>trending on GitHub.</h1>
-    <p>Explore rising open-source projects across AI, machine learning, programming languages and developer tools. Find your next project to learn from or build with.</p>
+  <main class="container main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Open Source Discovery</p>
+        <h1 id="hero-title">Trending on GitHub.</h1>
+        <p class="hero-subtitle">
+          Track rising repositories across AI, developer tools, and core systems — filterable by language, topic, and momentum.
+        </p>
+      </div>
 
-    <div class="stats">
-      <div class="stat"><strong id="repoCount">--</strong><small>Repositories</small></div>
-      <div class="stat"><strong>Daily</strong><small>Updates</small></div>
-      <div class="stat"><strong>Open</strong><small>Source</small></div>
-    </div>
-  </section>
+      <dl class="stats-grid" aria-label="Live summary metrics">
+        <div class="stat-card">
+          <dt class="stat-label" id="statPrimaryLabel">Shown repos</dt>
+          <dd class="stat-value" id="statShown">0</dd>
+        </div>
+        <div class="stat-card">
+          <dt class="stat-label" id="statSecondaryLabel">Stars gained</dt>
+          <dd class="stat-value stat-accent" id="statMomentum">—</dd>
+        </div>
+        <div class="stat-card">
+          <dt class="stat-label">Top language</dt>
+          <dd class="stat-value" id="statTopLang">—</dd>
+        </div>
+      </dl>
+    </section>
 
-  <div class="section-title">
-    <h2>🔥 Explore Trending Projects</h2>
-    <span id="updated">Loading update date...</span>
-  </div>
+    <section class="controls" aria-label="Filter and sort repositories">
+      <div class="controls-top">
+        <div class="tablist" role="tablist" aria-label="Repository collections">
+          <button type="button" class="tab" role="tab" id="tab-daily" data-tab="daily" aria-selected="true" aria-controls="results">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z"></path>
+            </svg>
+            <span>Daily</span>
+          </button>
+          <button type="button" class="tab" role="tab" id="tab-weekly" data-tab="weekly" aria-selected="false" aria-controls="results" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="3" y="4" width="18" height="18" rx="2"></rect>
+              <line x1="16" y1="2" x2="16" y2="6"></line>
+              <line x1="8" y1="2" x2="8" y2="6"></line>
+              <line x1="3" y1="10" x2="21" y2="10"></line>
+            </svg>
+            <span>Weekly</span>
+          </button>
+          <button type="button" class="tab" role="tab" id="tab-monthly" data-tab="monthly" aria-selected="false" aria-controls="results" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+              <polyline points="16 7 22 7 22 13"></polyline>
+            </svg>
+            <span>Monthly</span>
+          </button>
+          <button type="button" class="tab" role="tab" id="tab-popularity" data-tab="popularity" aria-selected="false" aria-controls="results" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"></path>
+              <path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"></path>
+              <path d="M4 22h16"></path>
+              <path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"></path>
+              <path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"></path>
+              <path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"></path>
+            </svg>
+            <span>Popularity</span>
+          </button>
+          <button type="button" class="tab" role="tab" id="tab-ai" data-tab="ai" aria-selected="false" aria-controls="results" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+              <rect x="9" y="9" width="6" height="6"></rect>
+              <line x1="9" y1="1" x2="9" y2="4"></line>
+              <line x1="15" y1="1" x2="15" y2="4"></line>
+              <line x1="9" y1="20" x2="9" y2="23"></line>
+              <line x1="15" y1="20" x2="15" y2="23"></line>
+              <line x1="20" y1="9" x2="23" y2="9"></line>
+              <line x1="20" y1="14" x2="23" y2="14"></line>
+              <line x1="1" y1="9" x2="4" y2="9"></line>
+              <line x1="1" y1="14" x2="4" y2="14"></line>
+            </svg>
+            <span>AI &amp; Tools</span>
+          </button>
+          <button type="button" class="tab" role="tab" id="tab-security" data-tab="security" aria-selected="false" aria-controls="results" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            <span>Security &amp; Prompts</span>
+          </button>
+          <button type="button" class="tab" role="tab" id="tab-saved" data-tab="saved" aria-selected="false" aria-controls="results" tabindex="-1">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span>Saved <span class="tab-count" id="savedCount">0</span></span>
+          </button>
+        </div>
 
-  <div class="toolbar">
-    <input id="search" type="search" placeholder="Search repositories, topics or languages...">
-    <select id="language">
-      <option value="">All languages</option>
-    </select>
-  </div>
+        <p class="freshness" id="freshnessText" title="Updated daily">
+          <span class="pulse-dot" aria-hidden="true"></span>
+          <span id="freshnessLabel">Loading update date...</span>
+        </p>
+      </div>
 
-  <div class="tabs">
-    <button class="tab active" data-period="daily">🔥 Daily</button>
-    <button class="tab" data-period="weekly">📅 Weekly</button>
-    <button class="tab" data-period="monthly">📈 Monthly</button>
-    <button class="tab" data-period="ai">🤖 AI & Tools</button>
-    <button class="tab" data-period="security">🛡️ Security & Prompts</button>
-    <button class="tab" data-period="popularity">Popularity</button>
-  </div>
+      <div class="controls-bar">
+        <div class="search-field">
+          <label class="sr-only" for="searchInput">Search repositories, topics, or languages</label>
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input
+            id="searchInput"
+            type="search"
+            aria-label="Search repositories, topics, or languages"
+            placeholder="Search repositories, topics, or languages..."
+            autocomplete="off"
+          />
+          <button type="button" class="clear-btn" id="clearSearch" aria-label="Clear search" hidden>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+          <kbd class="kbd-hint" id="kbdHint" aria-hidden="true">/</kbd>
+        </div>
 
-  <div class="toolbar" id="popularityToolbar" hidden>
-    <select id="popularityView">
-      <option value="most_starred">Most Starred</option>
-      <option value="most_forked">Most Forked</option>
-      <option value="rising_stars">Rising Stars (7 days)</option>
-      <option value="rising_forks">Rising Forks (7 days)</option>
-      <option value="new_projects">New Projects (30 days)</option>
-    </select>
-  </div>
-
-  <div class="section-title">
-    <h2 id="listTitle">Daily Trending</h2>
-    <span id="resultCount"></span>
-  </div>
-
-  <div class="grid" id="repositories">
-    <div class="empty">Loading trending repositories...</div>
-  </div>
-
-  <footer class="footer">
-    <p>
-      <a href="index.html">GitHub Trending</a> ·
-      <a href="ai-hub.html">AI Hub</a> ·
-      <a href="ai-directory.html">AI Directory</a> ·
-      <a href="rising-repos-guide.html">Rising Repos Guide</a> ·
-      <a href="monetize.html">Sponsorship</a> ·
-      <a href="https://github.com/aneelv75/github-trending">GitHub</a>
-    </p>
-  </footer>
-
-</div>
-
-<script>
-  const DATA_URL = "./trending.json";
-  let data = {};
-  let period = "daily";
-  let popularityView = "most_starred";
-
-  const SECURITY_RESOURCES = [
-    {
-      repo: "IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
-      url: "https://github.com/IamNiskey/CHAPTGPT-PROMPT-FOR-ETHICAL-HACKING",
-      description: "A collection of prompts related to ethical hacking and cybersecurity.",
-      language: "Security"
-    },
-    {
-      repo: "GitHub: ChatGPT Prompts topic",
-      url: "https://github.com/topics/chatgpt-prompts",
-      description: "Explore public repositories tagged with the ChatGPT prompts topic.",
-      language: "Prompts"
-    },
-    {
-      repo: "Batlez/ChatGPT-Jailbreak-Pro",
-      url: "https://github.com/Batlez/ChatGPT-Jailbreak-Pro",
-      description: "A public repository focused on jailbreak-style prompt examples. Review content and use responsibly.",
-      language: "Prompts"
-    }
-  ];
-
-  const $ = id => document.getElementById(id);
-
-  function getRepos() {
-    if (period === "security") return SECURITY_RESOURCES;
-
-    if (period === "popularity") {
-      return (data.popularity || {})[popularityView] || [];
-    }
-
-    const value = data[period];
-
-    if (Array.isArray(value)) return value;
-    if (value && Array.isArray(value.repositories)) return value.repositories;
-    if (value && Array.isArray(value.repos)) return value.repos;
-
-    return [];
-  }
-
-  function normalize(repo) {
-    return {
-      name: repo.repo || repo.name || repo.repository || repo.full_name || "Unknown repository",
-      url: repo.url || repo.link || repo.html_url || "#",
-      description: repo.description || "No description available.",
-      language: repo.language || "Other",
-      stars: repo.stars ?? repo.stars_today ?? repo.total_stars ?? 0,
-      forks: repo.forks,
-      starGrowth7d: repo.star_growth_7d,
-      forkGrowth7d: repo.fork_growth_7d,
-      createdAt: repo.created_at || "",
-      today: repo.today || repo.stars_today || repo.today_stars || repo.period_stars || "",
-
-      // Compatibility fields
-      desktop_app: repo.desktop_app || "",
-      helper_cli: repo.helper_cli || "",
-      test_matrix_url: repo.test_matrix_url || ""
-    };
-  }
-
-  function formatStars(value) {
-    if (typeof value === "number") return value.toLocaleString();
-    return value || "—";
-  }
-
-  // Render compatibility information
-  function renderCompatibility(repo) {
-    if (!repo.desktop_app && !repo.helper_cli && !repo.test_matrix_url) {
-      return "";
-    }
-
-    let html = `
-      <div class="compatibility">
-        <div class="compatibility-title">Platform Compatibility</div>
-    `;
-
-    if (repo.desktop_app) {
-      html += `<p><strong>Desktop App:</strong> ${escapeHTML(repo.desktop_app)}</p>`;
-    }
-
-    if (repo.helper_cli) {
-      html += `<p><strong>Helper/CLI:</strong> ${escapeHTML(repo.helper_cli)}</p>`;
-    }
-
-    if (repo.test_matrix_url) {
-      try {
-        const url = new URL(repo.test_matrix_url);
-
-        if (url.protocol === "https:") {
-          html += `<a href="${escapeHTML(url.href)}" target="_blank" rel="noopener noreferrer">View compatibility tests ↗</a>`;
-        }
-      } catch {
-        // Ignore invalid URLs
-      }
-    }
-
-    html += `</div>`;
-    return html;
-  }
-
-  function escapeHTML(value) {
-    return String(value).replace(/[&<>"']/g, char => ({
-      "&": "&amp;",
-      "<": "&lt;",
-      ">": "&gt;",
-      '"': "&quot;",
-      "'": "&#39;"
-    })[char]);
-  }
-
-  function render() {
-    const query = $("search").value.toLowerCase();
-    const selectedLanguage = $("language").value;
-    const sourceRepos = getRepos();
-
-    const repos = sourceRepos.map(normalize).filter(repo => {
-      const matchesSearch = [repo.name, repo.description, repo.language]
-        .join(" ").toLowerCase().includes(query);
-
-      const matchesLanguage = !selectedLanguage || repo.language === selectedLanguage;
-
-      return matchesSearch && matchesLanguage;
-    });
-
-    $("popularityToolbar").hidden = period !== "popularity";
-    $("repoCount").textContent = sourceRepos.length;
-    $("resultCount").textContent = `${repos.length} projects`;
-
-    const titles = {
-      daily: "Daily Trending",
-      weekly: "Weekly Trending",
-      monthly: "Monthly Trending",
-      ai: "AI & Developer Tools",
-      security: "Security & AI Prompts",
-      popularity: {
-        most_starred: "Most Starred Repositories",
-        most_forked: "Most Forked Repositories",
-        rising_stars: "Rising Stars - 7 Days",
-        rising_forks: "Rising Forks - 7 Days",
-        new_projects: "New Projects - 30 Days"
-      }[popularityView]
-    };
-
-    $("listTitle").textContent = titles[period];
-
-    $("repositories").innerHTML = repos.length ? repos.map(repo => {
-      const growth = [];
-
-      if (repo.starGrowth7d != null) {
-        growth.push(`${repo.starGrowth7d > 0 ? "+" : ""}${formatStars(repo.starGrowth7d)} stars / 7d`);
-      }
-
-      if (repo.forkGrowth7d != null) {
-        growth.push(`${repo.forkGrowth7d > 0 ? "+" : ""}${formatStars(repo.forkGrowth7d)} forks / 7d`);
-      }
-
-      return `
-        <article class="repo">
-          <a class="repo-name" href="${escapeHTML(repo.url)}" target="_blank" rel="noopener noreferrer">
-            ${escapeHTML(repo.name)}
-          </a>
-
-          <p>${escapeHTML(repo.description)}</p>
-
-          <span class="language">${escapeHTML(repo.language)}</span>
-
-          <div class="repo-meta">
-            <span>Stars: ${formatStars(repo.stars)}</span>
-            <span>Forks: ${formatStars(repo.forks)}</span>
-            ${repo.today ? `<span>${escapeHTML(repo.today)}</span>` : ""}
-            ${growth.map(item => `<span>${escapeHTML(item)}</span>`).join("")}
+        <div class="select-group">
+          <div class="select-wrap" id="popularityViewWrap" hidden>
+            <label class="sr-only" for="popularityView">Popularity ranking</label>
+            <select id="popularityView" aria-label="Popularity ranking">
+              <option value="most_starred">Most Starred</option>
+              <option value="most_forked">Most Forked</option>
+              <option value="rising_stars">Rising Stars (7d)</option>
+              <option value="rising_forks">Rising Forks (7d)</option>
+              <option value="new_projects">New Projects (30d)</option>
+            </select>
           </div>
 
-          ${renderCompatibility(repo)}
-        </article>
-      `;
-    }).join("") : '<div class="empty">No repositories found.</div>';
-  }
+          <div class="select-wrap">
+            <label class="sr-only" for="languageSelect">Filter by language</label>
+            <select id="languageSelect" aria-label="Filter by language">
+              <option value="all">All languages</option>
+            </select>
+          </div>
 
-  function updateLanguages() {
-    const languages = new Set();
+          <div class="select-wrap">
+            <label class="sr-only" for="sortSelect">Sort repositories</label>
+            <select id="sortSelect" aria-label="Sort repositories">
+              <option value="gain">Stars gained</option>
+              <option value="stars">Total stars</option>
+              <option value="forks">Most forks</option>
+              <option value="name">Name (A–Z)</option>
+            </select>
+          </div>
 
-    Object.keys(data).forEach(key => {
-      if (key === "popularity") return;
+          <div class="view-toggle" role="group" aria-label="Layout view">
+            <button type="button" class="view-btn" id="viewGrid" aria-pressed="true" aria-label="Card grid view" title="Grid view">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+              </svg>
+            </button>
+            <button type="button" class="view-btn" id="viewList" aria-pressed="false" aria-label="Compact list view" title="List view">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="8" y1="6" x2="21" y2="6"></line>
+                <line x1="8" y1="12" x2="21" y2="12"></line>
+                <line x1="8" y1="18" x2="21" y2="18"></line>
+                <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                <line x1="3" y1="18" x2="3.01" y2="18"></line>
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
 
-      const value = data[key];
-      const repos = Array.isArray(value)
-        ? value
-        : value?.repositories || value?.repos || [];
+    <section id="results" class="results-section" aria-live="polite" aria-labelledby="resultsTitle">
+      <div class="results-header">
+        <div class="results-title-row">
+          <h2 id="resultsTitle">Daily Trending</h2>
+          <span class="result-count" id="resultCount">Loading…</span>
+        </div>
+        <div class="active-filters" id="activeFilters" hidden></div>
+      </div>
 
-      repos.forEach(repo => {
-        if (repo.language) languages.add(repo.language);
-      });
-    });
+      <div id="repoContainer" class="repo-grid">
+        <div class="empty-state">
+          <h3>Loading trending repositories…</h3>
+          <p>Fetching the latest snapshot from <code>trending.json</code>.</p>
+        </div>
+      </div>
+    </section>
+  </main>
 
-    const select = $("language");
-    const current = select.value;
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <p class="footer-brand">GitHub Trending</p>
+        <p class="footer-note" id="footerSourceNote">
+          Powered by <code>trending.json</code> · Auto-updated daily via GitHub Actions.
+        </p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">GitHub Trending</a>
+        <a href="ai-hub.html">AI Hub</a>
+        <a href="ai-directory.html">AI Directory</a>
+        <a href="rising-repos-guide.html">Rising Repos Guide</a>
+        <a href="monetize.html">Sponsorship</a>
+        <a href="https://github.com/aneelv75/github-trending" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+    </div>
+  </footer>
 
-    select.innerHTML = '<option value="">All languages</option>';
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
 
-    [...languages].sort().forEach(language => {
-      const option = document.createElement("option");
-      option.value = language;
-      option.textContent = language;
-      select.appendChild(option);
-    });
-
-    select.value = current;
-  }
-
-  async function loadData() {
-    try {
-      const response = await fetch(DATA_URL);
-
-      if (!response.ok) {
-        throw new Error("Unable to load trending data");
-      }
-
-      data = await response.json();
-
-      $("updated").textContent = data.updated_at
-        ? `Updated: ${new Date(data.updated_at).toLocaleString()}`
-        : "Updated daily";
-
-      updateLanguages();
-      render();
-    } catch (error) {
-      console.error(error);
-      $("repositories").innerHTML =
-        '<div class="empty">Unable to load repositories. Please try again later.</div>';
-    }
-  }
-
-  document.querySelectorAll(".tab").forEach(button => {
-    button.addEventListener("click", () => {
-      document.querySelectorAll(".tab").forEach(tab => tab.classList.remove("active"));
-
-      button.classList.add("active");
-      period = button.dataset.period;
-
-      render();
-    });
-  });
-
-  $("search").addEventListener("input", render);
-  $("language").addEventListener("change", render);
-
-  $("popularityView").addEventListener("change", event => {
-    popularityView = event.target.value;
-    render();
-  });
-
-  loadData();
-</script>
-
+  <script src="./app.js" defer></script>
 </body>
 </html>
