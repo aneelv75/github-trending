@@ -16,6 +16,7 @@ import traceback
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 from urllib.parse import quote
+from xml.sax.saxutils import escape as xml_escape
 
 import requests
 from bs4 import BeautifulSoup
@@ -26,6 +27,7 @@ DOCS = ROOT / "docs"
 DATA_DIR = ROOT / "data"
 
 DATA_FILE = DOCS / "trending.json"
+FEED_FILE = DOCS / "feed.xml"
 HISTORY_FILE = DATA_DIR / "trending_history.json"
 
 START = "<!-- TRENDING:START -->"
@@ -291,6 +293,49 @@ def section(title, repositories):
     return "\n".join(lines)
 
 
+def write_rss_feed(repositories, now_dt):
+    """Write a lightweight RSS 2.0 feed of today's trending repositories."""
+    site_url = "https://aneelv75.github.io/github-trending/"
+    pub_date = now_dt.strftime("%a, %d %b %Y %H:%M:%S +0000")
+
+    items_xml = []
+    for repo in repositories[:20]:
+        name = repo.get("repo", "Unknown")
+        url = repo.get("url", site_url)
+        desc = repo.get("description", "No description provided.")
+        lang = repo.get("language") or "Open Source"
+        stars = repo.get("stars", 0)
+        period_text = repo.get("period_stars_text", "")
+        meta = f"{lang} · {stars:,} stars"
+        if period_text:
+            meta += f" · {period_text}"
+        items_xml.append(
+            f"    <item>\n"
+            f"      <title>{xml_escape(name)} ({xml_escape(meta)})</title>\n"
+            f"      <link>{xml_escape(url)}</link>\n"
+            f"      <guid isPermaLink=\"true\">{xml_escape(url)}</guid>\n"
+            f"      <pubDate>{pub_date}</pubDate>\n"
+            f"      <description>{xml_escape(desc)}</description>\n"
+            f"    </item>"
+        )
+
+    rss = (
+        '<?xml version="1.0" encoding="UTF-8"?>\n'
+        '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">\n'
+        "  <channel>\n"
+        "    <title>GitHub Trending</title>\n"
+        f"    <link>{site_url}</link>\n"
+        "    <description>Daily trending open-source GitHub repositories across AI, developer tools, and programming languages.</description>\n"
+        "    <language>en-us</language>\n"
+        f"    <lastBuildDate>{pub_date}</lastBuildDate>\n"
+        f'    <atom:link href="{site_url}feed.xml" rel="self" type="application/rss+xml" />\n'
+        + "\n".join(items_xml)
+        + "\n  </channel>\n</rss>\n"
+    )
+    FEED_FILE.write_text(rss, encoding="utf-8")
+    print(f"RSS feed updated: {FEED_FILE}")
+
+
 def main():
     now_dt = datetime.now(timezone.utc)
     today = now_dt.date()
@@ -356,6 +401,7 @@ def main():
         json.dumps(dashboard_data, indent=2, ensure_ascii=False) + "\n",
         encoding="utf-8",
     )
+    write_rss_feed(daily, now_dt)
     README.write_text(updated_readme, encoding="utf-8")
 
     print("README updated successfully.")
