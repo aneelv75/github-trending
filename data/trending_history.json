@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T09:51:09+00:00",
+  "updated_at": "2027-01-02T07:42:12+00:00",
   "snapshots": {
     "2026-12-23": [
       "1jehuang/jcode",
@@ -79,6 +79,23 @@
       "physicsdolphin/nv-uefi-unlocker",
       "shinyobjectz/raea",
       "soxoj/maigret"
+    ],
+    "2027-01-02": [
+      "alexsjones/llmfit",
+      "davidhdev/react-bits",
+      "firecrawl/firecrawl",
+      "google/osv-scanner",
+      "hatchet-dev/hatchet",
+      "huggingface/speech-to-speech",
+      "keygraphhq/shannon",
+      "ladybirdbrowser/ladybird",
+      "mattpocock/skills",
+      "nvidia/skillevaluator",
+      "openbmb/minicpm-o",
+      "physicsdolphin/nv-uefi-unlocker",
+      "soxoj/maigret",
+      "t8y2/motty",
+      "unslothai/unsloth"
     ]
   }
 }
