@@ -1,11 +1,12 @@
-
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="description" content="Curated AI tools and weekly picks for developers — featured open-source models, coding assistants and AI agents worth trying.">
-<title>AI Hub | Curated AI Tools & Weekly Picks</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0b0f14" />
+  <meta name="description" content="Curated AI tools and weekly picks for developers — featured open-source models, coding assistants and AI agents worth trying." />
+  <title>AI Hub | Curated AI Tools &amp; Weekly Picks</title>
+
   <!-- Canonical -->
   <link rel="canonical" href="https://aneelv75.github.io/github-trending/ai-hub.html" />
 
@@ -16,8 +17,9 @@
   <meta property="og:description" content="Discover useful AI tools, open-source projects, coding assistants and AI resources." />
   <meta property="og:url" content="https://aneelv75.github.io/github-trending/ai-hub.html" />
   <meta property="og:image" content="https://aneelv75.github.io/github-trending/og-image.png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="AI Hub | GitHub Trending" />
@@ -39,727 +41,359 @@
   }
   </script>
 
-<style>
-:root {
-  --bg:#0b1220;
-  --panel:#142238;
-  --border:#30445f;
-  --text:#eef5ff;
-  --muted:#a9bdd4;
-  --blue:#38bdf8;
-  --green:#75e2bc;
-  --purple:#a78bfa;
-}
-
-* { box-sizing:border-box; }
-
-body {
-  margin:0;
-  background:var(--bg);
-  color:var(--text);
-  font-family:Arial,sans-serif;
-  line-height:1.6;
-}
-
-.container {
-  max-width:1180px;
-  margin:auto;
-  padding:24px;
-}
-
-a { color:var(--blue); }
-
-nav {
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  gap:15px;
-  flex-wrap:wrap;
-  margin-bottom:35px;
-}
-
-.brand {
-  font-size:21px;
-  font-weight:bold;
-  color:var(--text);
-  text-decoration:none;
-}
-
-.nav-links {
-  display:flex;
-  gap:15px;
-  flex-wrap:wrap;
-  font-size:14px;
-}
-
-.nav-links a { text-decoration:none; }
-
-.hero {
-  padding:48px 30px;
-  border:1px solid var(--border);
-  border-radius:20px;
-  background:linear-gradient(135deg,#172d4a,#28204b);
-}
-
-.eyebrow {
-  color:var(--blue);
-  font-weight:bold;
-  font-size:12px;
-  letter-spacing:1px;
-}
-
-.hero h1 {
-  font-size:clamp(34px,6vw,55px);
-  line-height:1.1;
-  margin:15px 0;
-}
-
-.hero h1 span { color:var(--blue); }
-
-.hero p {
-  max-width:700px;
-  color:var(--muted);
-}
-
-.actions {
-  display:flex;
-  gap:12px;
-  flex-wrap:wrap;
-  margin-top:24px;
-}
-
-.btn {
-  display:inline-block;
-  padding:11px 17px;
-  border-radius:9px;
-  text-decoration:none;
-  font-weight:bold;
-  background:var(--blue);
-  color:#07111e;
-}
-
-.btn.secondary {
-  background:transparent;
-  color:var(--text);
-  border:1px solid var(--border);
-}
-
-.stats {
-  display:flex;
-  gap:15px;
-  flex-wrap:wrap;
-  margin-top:28px;
-}
-
-.stat {
-  background:#0b1220a8;
-  border:1px solid var(--border);
-  border-radius:10px;
-  padding:14px 20px;
-  min-width:130px;
-}
-
-.stat strong {
-  display:block;
-  font-size:23px;
-}
-
-.stat small { color:var(--muted); }
-
-.section { margin-top:38px; }
-
-.section h2 { font-size:23px; }
-
-.section-intro {
-  color:var(--muted);
-  font-size:14px;
-}
-
-.categories {
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(145px,1fr));
-  gap:12px;
-}
-
-.category {
-  text-align:left;
-  background:var(--panel);
-  color:var(--text);
-  border:1px solid var(--border);
-  border-radius:12px;
-  padding:17px;
-  cursor:pointer;
-}
-
-.category:hover,
-.category.active {
-  border-color:var(--blue);
-  background:#1b3452;
-}
-
-.category strong {
-  display:block;
-  margin-top:8px;
-}
-
-.category small { color:var(--muted); }
-
-.controls {
-  display:flex;
-  gap:10px;
-  flex-wrap:wrap;
-  margin:18px 0;
-}
-
-input,select,button { font:inherit; }
-
-input,select {
-  background:var(--panel);
-  color:var(--text);
-  border:1px solid var(--border);
-  padding:12px;
-  border-radius:9px;
-}
-
-#search {
-  flex:1 1 250px;
-  min-width:0;
-}
-
-select { min-width:160px; }
-
-.filters {
-  display:flex;
-  gap:8px;
-  flex-wrap:wrap;
-  margin-bottom:17px;
-}
-
-.filter {
-  background:var(--panel);
-  color:var(--muted);
-  border:1px solid var(--border);
-  border-radius:30px;
-  padding:8px 14px;
-  cursor:pointer;
-}
-
-.filter.active {
-  color:var(--text);
-  border-color:var(--blue);
-  background:#1b3452;
-}
-
-.results {
-  color:var(--muted);
-  font-size:13px;
-  margin:12px 0;
-}
-
-.grid {
-  display:grid;
-  grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));
-  gap:15px;
-}
-
-.card {
-  background:var(--panel);
-  border:1px solid var(--border);
-  border-radius:14px;
-  padding:19px;
-  display:flex;
-  flex-direction:column;
-  min-height:225px;
-}
-
-.card:hover { border-color:var(--blue); }
-
-.card h3 { margin:13px 0 6px; }
-
-.card p {
-  color:var(--muted);
-  font-size:14px;
-  flex:1;
-}
-
-.badges {
-  display:flex;
-  flex-wrap:wrap;
-  gap:7px;
-}
-
-.badge {
-  padding:4px 8px;
-  border-radius:6px;
-  background:#203752;
-  font-size:11px;
-}
-
-.badge.free {
-  color:var(--green);
-}
-
-.badge.featured {
-  color:#fbbf24;
-}
-
-.tags {
-  display:flex;
-  gap:5px;
-  flex-wrap:wrap;
-}
-
-.tags span {
-  font-size:11px;
-  color:var(--muted);
-  background:#0b1220;
-  padding:4px 7px;
-  border-radius:5px;
-}
-
-.card-footer {
-  border-top:1px solid var(--border);
-  margin-top:15px;
-  padding-top:12px;
-}
-
-.card-footer a {
-  font-weight:bold;
-  text-decoration:none;
-  font-size:13px;
-}
-
-.empty {
-  grid-column:1/-1;
-  padding:35px;
-  text-align:center;
-  color:var(--muted);
-  border:1px dashed var(--border);
-  border-radius:12px;
-}
-
-.promo {
-  margin-top:40px;
-  padding:28px;
-  border:1px solid var(--border);
-  border-radius:16px;
-  background:linear-gradient(120deg,#182b45,#201d3e);
-}
-
-.notice {
-  margin-top:25px;
-  padding:15px;
-  background:var(--panel);
-  border-left:3px solid var(--blue);
-  color:var(--muted);
-  font-size:13px;
-}
-
-footer {
-  margin-top:45px;
-  padding-top:20px;
-  border-top:1px solid var(--border);
-  text-align:center;
-  color:var(--muted);
-  font-size:13px;
-}
-
-@media(max-width:600px) {
-  .container { padding:15px; }
-  .hero { padding:30px 20px; }
-  nav { align-items:flex-start; }
-}
-</style>
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%230b0f14'/%3E%3Cpath d='M7 22l6-7 4 4 8-10' fill='none' stroke='%233fb950' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='25' cy='9' r='2.5' fill='%236cb6ff'/%3E%3C/svg%3E"
+  />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
-
 <body>
-<main class="container">
+  <a class="skip-link" href="#explore">Skip to AI tools</a>
 
-<nav>
-  <a class="brand" href="index.html">↗ GitHub Trending</a>
-  <div class="nav-links">
-    <a href="ai-directory.html">AI Radar</a>
-    <a href="index.html">Trending</a>
-    <a href="index.html">Security</a>
-    <a href="monetize.html">Earn with us</a>
-  </div>
-</nav>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="22 7 13.5 15.5 8.5 10.5 2 17"></polyline>
+            <polyline points="16 7 22 7 22 13"></polyline>
+          </svg>
+        </span>
+        <span class="brand-text">GitHub Trending</span>
+      </a>
 
-<section class="hero">
-  <div class="eyebrow">✦ DISCOVER · EXPLORE · BUILD</div>
-
-  <h1>Welcome to the <span>AI Hub.</span></h1>
-
-  <p>
-    Discover useful AI tools, open-source projects,
-    coding assistants and automation platforms.
-    Find the right tools for your next project.
-  </p>
-
-  <div class="actions">
-    <a class="btn" href="#explore">Explore AI tools ↓</a>
-    <a class="btn secondary"
-       href="https://github.com/aneelv75/github-trending/issues/new?template=ai-tool-submission.yml">
-       Submit your tool
-    </a>
-  </div>
-
-  <div class="stats">
-    <div class="stat">
-      <strong id="totalTools">--</strong>
-      <small>Curated tools</small>
+      <nav class="header-nav" aria-label="Main navigation">
+        <a class="nav-link" href="index.html">Trending</a>
+        <a class="nav-link is-active" href="ai-hub.html" aria-current="page">AI Hub</a>
+        <a class="nav-link" href="ai-directory.html">AI Radar</a>
+        <button
+          type="button"
+          class="icon-btn"
+          id="themeToggle"
+          aria-label="Switch to light theme"
+          title="Switch theme"
+        >
+          <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"></path>
+          </svg>
+        </button>
+        <a
+          class="btn-primary"
+          href="https://github.com/aneelv75/github-trending"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Star on GitHub"
+          title="Star on GitHub"
+        >
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 .587l3.668 7.568 8.332 1.151-6.064 5.828 1.48 8.279L12 19.446l-7.417 3.967 1.481-8.279L0 9.306l8.332-1.151z"></path>
+          </svg>
+          <span>Star on GitHub</span>
+        </a>
+      </nav>
     </div>
-    <div class="stat">
-      <strong id="totalCategories">--</strong>
-      <small>Categories</small>
+  </header>
+
+  <main class="container main-content">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow">Curated Directory</p>
+        <h1 id="hero-title">AI Hub.</h1>
+        <p class="hero-subtitle">
+          Discover useful AI tools, open-source models, coding assistants, and automation platforms worth trying.
+        </p>
+      </div>
+
+      <dl class="stats-grid" aria-label="AI Hub summary metrics">
+        <div class="stat-card">
+          <dt class="stat-label">Curated tools</dt>
+          <dd class="stat-value" id="totalTools">--</dd>
+        </div>
+        <div class="stat-card">
+          <dt class="stat-label">Categories</dt>
+          <dd class="stat-value stat-accent" id="totalCategories">--</dd>
+        </div>
+        <div class="stat-card">
+          <dt class="stat-label">Access</dt>
+          <dd class="stat-value">Free</dd>
+        </div>
+      </dl>
+    </section>
+
+    <section class="subpage-section" aria-labelledby="cat-title">
+      <h2 id="cat-title">Explore by category</h2>
+      <p class="subpage-intro">Choose a category to focus the directory.</p>
+      <div id="categories" class="cat-grid"></div>
+    </section>
+
+    <section class="controls" id="explore" aria-label="Filter and search AI tools">
+      <div class="controls-top">
+        <div class="pill-bar" role="group" aria-label="Access filters">
+          <button type="button" class="tab" data-filter="All" aria-selected="true" aria-pressed="true">All tools</button>
+          <button type="button" class="tab" data-filter="Free" aria-selected="false" aria-pressed="false">Free</button>
+          <button type="button" class="tab" data-filter="Open source" aria-selected="false" aria-pressed="false">Open source</button>
+          <button type="button" class="tab" data-filter="Local" aria-selected="false" aria-pressed="false">Run locally</button>
+          <button type="button" class="tab" data-filter="Free tier" aria-selected="false" aria-pressed="false">Free tier</button>
+        </div>
+
+        <a
+          class="btn-secondary subpage-btn-link"
+          href="https://github.com/aneelv75/github-trending/issues/new?template=ai-tool-submission.yml"
+          target="_blank"
+          rel="noopener noreferrer"
+        >Submit a tool ↗</a>
+      </div>
+
+      <div class="controls-bar">
+        <div class="search-field">
+          <label class="sr-only" for="search">Search AI tools</label>
+          <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input id="search" type="search" aria-label="Search AI tools" placeholder="Search AI tools, models, coding, agents..." autocomplete="off" />
+        </div>
+
+        <div class="select-group">
+          <div class="select-wrap">
+            <label class="sr-only" for="sort">Sort AI tools</label>
+            <select id="sort" aria-label="Sort AI tools">
+              <option value="default">Default order</option>
+              <option value="name">Name (A–Z)</option>
+            </select>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="results-section" aria-live="polite">
+      <div class="results-header">
+        <div class="results-title-row">
+          <h2>Curated AI Tools</h2>
+          <span class="result-count" id="results">Loading tools…</span>
+        </div>
+      </div>
+      <div id="toolsGrid" class="repo-grid">
+        <div class="empty-state"><h3>Loading AI tools…</h3></div>
+      </div>
+    </section>
+
+    <section class="promo-card" aria-labelledby="promo-title">
+      <div>
+        <h2 id="promo-title">Building an AI product?</h2>
+        <p>Introduce it to developers exploring GitHub Trending. Sponsored listings launch offer: <strong>₹1,000</strong> (clearly labelled, never affects organic rankings).</p>
+      </div>
+      <div class="promo-actions">
+        <a class="btn-primary" href="https://github.com/aneelv75/github-trending/issues/new?template=sponsored-listing.yml" target="_blank" rel="noopener noreferrer">Enquire</a>
+        <a class="btn-secondary subpage-btn-link" href="monetize.html">View options</a>
+      </div>
+    </section>
+
+    <p class="notice-bar">
+      Tool descriptions and access labels are curated information, not guarantees of current pricing or availability. Always check the official website and licence.
+    </p>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-meta">
+        <p class="footer-brand">AI Hub · GitHub Trending</p>
+        <p class="footer-note">Curated open-source &amp; developer AI tools · Maintained by @aneelv75.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer navigation">
+        <a href="index.html">GitHub Trending</a>
+        <a href="ai-hub.html">AI Hub</a>
+        <a href="ai-directory.html">AI Radar</a>
+        <a href="rising-repos-guide.html">Rising Repos Guide</a>
+        <a href="monetize.html">Sponsorship</a>
+        <a href="https://github.com/aneelv75/github-trending" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
     </div>
-    <div class="stat">
-      <strong>Free</strong>
-      <small>To explore</small>
-    </div>
-  </div>
-</section>
+  </footer>
 
-<section class="section">
-  <h2>Explore by category</h2>
-  <p class="section-intro">
-    Choose the type of AI tool you want to discover.
-  </p>
-  <div id="categories" class="categories"></div>
-</section>
-
-<section class="section" id="explore">
-  <h2>Explore AI tools</h2>
-  <p class="section-intro">
-    Search and filter our curated AI tools directory.
-  </p>
-
-  <div class="controls">
-    <input id="search"
-           type="search"
-           placeholder="Search AI tools, models, coding, agents..."
-           aria-label="Search AI tools">
-
-    <select id="sort">
-      <option value="default">Default order</option>
-      <option value="name">Name A–Z</option>
-    </select>
-  </div>
-
-  <div class="filters">
-    <button class="filter active" data-filter="All">All tools</button>
-    <button class="filter" data-filter="Free">Free</button>
-    <button class="filter" data-filter="Open source">Open source</button>
-    <button class="filter" data-filter="Local">Run locally</button>
-    <button class="filter" data-filter="Free tier">Free tier</button>
-  </div>
-
-  <div id="results" class="results">Loading tools...</div>
-  <div id="toolsGrid" class="grid">
-    <div class="empty">Loading AI tools...</div>
-  </div>
-</section>
-
-<section class="promo">
-  <h2>Are you building an AI product?</h2>
-  <p>
-    Introduce your product to developers and AI enthusiasts
-    exploring GitHub Trending.
-  </p>
-  <p>
-    <strong>Sponsored listing launch offer: ₹1,000</strong>
-  </p>
-  <p class="section-intro">
-    Subject to review and availability. Sponsored listings
-    are labelled and never influence organic rankings.
-  </p>
-  <div class="actions">
-    <a class="btn"
-       href="https://github.com/aneelv75/github-trending/issues/new?template=sponsored-listing.yml">
-       Enquire about sponsorship
-    </a>
-    <a class="btn secondary" href="monetize.html">
-       View business opportunities
-    </a>
-  </div>
-</section>
-
-<div class="notice">
-  Tool descriptions and access labels are curated information,
-  not guarantees of current pricing or availability.
-  Always check the official website and licence.
-</div>
-
-<footer>
-  <p>AI Hub · Part of GitHub Trending</p>
-  <p>
-    <a href="ai-directory.html">AI Radar</a> ·
-    <a href="index.html">GitHub Trending</a> ·
-    <a href="monetize.html">Monetization</a> ·
-    <a href="https://github.com/aneelv75/github-trending">GitHub</a>
-  </p>
-  <p>Maintained by @aneelv75</p>
-</footer>
-
-</main>
-
-<script>
-"use strict";
-
-const DATA_URL = "./ai-tools.json";
-
-let tools = [];
-let selectedCategory = "All";
-let selectedFilter = "All";
-
-const categoryIcons = {
-  "AI Models": "🧠",
-  "Coding AI": "⌨️",
-  "AI Agents": "🤖",
-  "Image & Video": "🎨",
-  "Audio AI": "🎙️",
-  "Automation": "⚡"
-};
-
-const $ = id => document.getElementById(id);
-
-function element(tag, className, text) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  if (text !== undefined) node.textContent = text;
-  return node;
-}
-
-function validUrl(value) {
-  try {
-    const url = new URL(value);
-    return url.protocol === "https:";
-  } catch {
-    return false;
-  }
-}
-
-function renderCategories() {
-  const categories = [...new Set(tools.map(x => x.category))]
-    .filter(Boolean);
-
-  $("totalCategories").textContent = categories.length;
-
-  const container = $("categories");
-  container.replaceChildren();
-
-  const all = element("button", "category", "🌐");
-  all.type = "button";
-  all.appendChild(element("strong", "", "All categories"));
-  all.appendChild(element("small", "", tools.length + " tools"));
-  all.dataset.category = "All";
-  container.appendChild(all);
-
-  categories.forEach(category => {
-    const count = tools.filter(x => x.category === category).length;
-    const button = element(
-      "button",
-      "category",
-      categoryIcons[category] || "✦"
-    );
-
-    button.type = "button";
-    button.dataset.category = category;
-    button.appendChild(element("strong", "", category));
-    button.appendChild(element("small", "", count + " tools"));
-    container.appendChild(button);
-  });
-
-  updateCategoryButtons();
-}
-
-function updateCategoryButtons() {
-  document.querySelectorAll("[data-category]").forEach(button => {
-    button.classList.toggle(
-      "active",
-      button.dataset.category === selectedCategory
-    );
-  });
-}
-
-function matchesFilter(tool) {
-  if (selectedFilter === "All") return true;
-  if (selectedFilter === "Free") {
-    return tool.access === "Free" ||
-           tool.access === "Free software" ||
-           tool.access === "Free self-hosted";
-  }
-  if (selectedFilter === "Open source") {
-    return tool.open_source === true;
-  }
-  if (selectedFilter === "Local") {
-    return /local|self-hosted/i.test(tool.kind || "");
-  }
-  if (selectedFilter === "Free tier") {
-    return tool.access === "Free tier";
-  }
-  return true;
-}
-
-function renderTools() {
-  const query = $("search").value.trim().toLowerCase();
-
-  let filtered = tools.filter(tool => {
-    const searchable = [
-      tool.name,
-      tool.description,
-      tool.category,
-      tool.best_for,
-      tool.kind,
-      ...(Array.isArray(tool.tags) ? tool.tags : [])
-    ].join(" ").toLowerCase();
-
-    return (
-      (selectedCategory === "All" ||
-       tool.category === selectedCategory) &&
-      searchable.includes(query) &&
-      matchesFilter(tool)
-    );
-  });
-
-  if ($("sort").value === "name") {
-    filtered.sort((a, b) =>
-      a.name.localeCompare(b.name)
-    );
-  }
-
-  $("results").textContent =
-    "Showing " + filtered.length + " of " + tools.length + " tools";
-
-  const grid = $("toolsGrid");
-  grid.replaceChildren();
-
-  if (!filtered.length) {
-    grid.appendChild(element(
-      "div",
-      "empty",
-      "No matching tools. Try another search or filter."
-    ));
-    updateCategoryButtons();
-    return;
-  }
-
-  filtered.forEach(tool => {
-    const card = element("article", "card");
-    const badges = element("div", "badges");
-
-    badges.appendChild(element("span", "badge", tool.category));
-    badges.appendChild(element(
-      "span",
-      "badge free",
-      tool.access || "Check access"
-    ));
-
-    card.appendChild(badges);
-    card.appendChild(element("h3", "", tool.name));
-    card.appendChild(element("p", "", tool.description));
-
-    const tags = element("div", "tags");
-    (Array.isArray(tool.tags) ? tool.tags : []).forEach(tag => {
-      tags.appendChild(element("span", "", tag));
+  <script>
+    "use strict";
+    const THEME_KEY = "gh-trending-v2-theme";
+    const themeToggle = document.getElementById("themeToggle");
+    function applyTheme(theme) {
+      document.documentElement.setAttribute("data-theme", theme);
+      themeToggle.setAttribute("aria-label", theme === "dark" ? "Switch to light theme" : "Switch to dark theme");
+      try { localStorage.setItem(THEME_KEY, theme); } catch {}
+    }
+    try { applyTheme(localStorage.getItem(THEME_KEY) || "dark"); } catch { applyTheme("dark"); }
+    themeToggle.addEventListener("click", () => {
+      applyTheme((document.documentElement.getAttribute("data-theme") || "dark") === "dark" ? "light" : "dark");
     });
 
-    card.appendChild(tags);
+    const DATA_URL = "./ai-tools.json";
+    let tools = [];
+    let selectedCategory = "All";
+    let selectedFilter = "All";
 
-    card.appendChild(element(
-      "p",
-      "section-intro",
-      "Best for: " + (tool.best_for || "General use")
-    ));
+    const $ = id => document.getElementById(id);
+    const el = (tag, className, text) => {
+      const node = document.createElement(tag);
+      if (className) node.className = className;
+      if (text !== undefined) node.textContent = text;
+      return node;
+    };
+    const validUrl = value => {
+      try { return new URL(value).protocol === "https:"; } catch { return false; }
+    };
 
-    const footer = element("div", "card-footer");
+    function renderCategories() {
+      const categories = [...new Set(tools.map(x => x.category))].filter(Boolean);
+      $("totalCategories").textContent = categories.length;
+      const container = $("categories");
+      container.replaceChildren();
 
-    if (validUrl(tool.url)) {
-      const link = element("a", "", "Visit official website ↗");
-      link.href = tool.url;
-      link.target = "_blank";
-      link.rel = "noopener noreferrer";
-      footer.appendChild(link);
-    } else {
-      footer.textContent = "Official link unavailable";
+      const makeBtn = (label, count, value) => {
+        const b = el("button", "cat-card");
+        b.type = "button";
+        b.dataset.category = value;
+        b.setAttribute("aria-pressed", String(selectedCategory === value));
+        b.appendChild(el("strong", "", label));
+        b.appendChild(el("small", "", count + " tools"));
+        return b;
+      };
+
+      container.appendChild(makeBtn("All categories", tools.length, "All"));
+      categories.forEach(c => {
+        makeBtn && container.appendChild(makeBtn(c, tools.filter(x => x.category === c).length, c));
+      });
     }
 
-    card.appendChild(footer);
-    grid.appendChild(card);
-  });
+    function updateCategoryButtons() {
+      document.querySelectorAll("[data-category]").forEach(b => {
+        b.setAttribute("aria-pressed", String(b.dataset.category === selectedCategory));
+      });
+    }
 
-  updateCategoryButtons();
-}
+    function matchesFilter(tool) {
+      if (selectedFilter === "All") return true;
+      if (selectedFilter === "Free") return tool.access === "Free" || tool.access === "Free software" || tool.access === "Free self-hosted";
+      if (selectedFilter === "Open source") return tool.open_source === true;
+      if (selectedFilter === "Local") return /local|self-hosted/i.test(tool.kind || "");
+      if (selectedFilter === "Free tier") return tool.access === "Free tier";
+      return true;
+    }
 
-document.addEventListener("click", event => {
-  const categoryButton = event.target.closest("[data-category]");
-  if (categoryButton) {
-    selectedCategory = categoryButton.dataset.category;
-    renderTools();
-  }
+    function renderTools() {
+      const query = $("search").value.trim().toLowerCase();
+      let filtered = tools.filter(tool => {
+        const searchable = [tool.name, tool.description, tool.category, tool.best_for, tool.kind, ...(Array.isArray(tool.tags) ? tool.tags : [])].join(" ").toLowerCase();
+        return (selectedCategory === "All" || tool.category === selectedCategory) && searchable.includes(query) && matchesFilter(tool);
+      });
 
-  const filterButton = event.target.closest("[data-filter]");
-  if (filterButton) {
-    selectedFilter = filterButton.dataset.filter;
+      if ($("sort").value === "name") filtered.sort((a, b) => a.name.localeCompare(b.name));
 
-    document.querySelectorAll("[data-filter]").forEach(button => {
-      button.classList.toggle(
-        "active",
-        button === filterButton
-      );
+      $("results").textContent = `${filtered.length} of ${tools.length} tools`;
+      const grid = $("toolsGrid");
+      grid.replaceChildren();
+
+      if (!filtered.length) {
+        const empty = el("div", "empty-state");
+        empty.appendChild(el("h3", "", "No matching tools"));
+        empty.appendChild(el("p", "", "Try another search term, category, or access filter."));
+        grid.appendChild(empty);
+        updateCategoryButtons();
+        return;
+      }
+
+      filtered.forEach(tool => {
+        const card = el("article", "repo-card");
+        const badges = el("div", "card-badges");
+        badges.appendChild(el("span", "badge-cat", tool.category));
+        badges.appendChild(el("span", "badge-access", tool.access || "Check access"));
+        card.appendChild(badges);
+
+        const heading = el("div", "card-heading");
+        const h3 = el("h3", "", tool.name);
+        heading.appendChild(h3);
+        const top = el("div", "card-top");
+        top.appendChild(heading);
+        card.appendChild(top);
+
+        card.appendChild(el("p", "repo-desc", tool.description));
+
+        if (Array.isArray(tool.tags) && tool.tags.length) {
+          const tags = el("div", "topic-row");
+          tool.tags.slice(0, 4).forEach(tag => {
+            const btn = el("button", "topic-pill", tag);
+            btn.type = "button";
+            btn.dataset.tag = tag;
+            tags.appendChild(btn);
+          });
+          card.appendChild(tags);
+        }
+
+        const best = el("p", "best-for");
+        best.appendChild(el("strong", "", "Best for: "));
+        best.appendChild(document.createTextNode(tool.best_for || "General use"));
+        card.appendChild(best);
+
+        const footer = el("div", "card-footer");
+        footer.appendChild(el("span", "lang-badge", tool.open_source ? "Open source" : "Hosted / proprietary"));
+        if (validUrl(tool.url)) {
+          const link = el("a", "tool-link", "Official site ↗");
+          link.href = tool.url;
+          link.target = "_blank";
+          link.rel = "noopener noreferrer";
+          footer.appendChild(link);
+        }
+        card.appendChild(footer);
+        grid.appendChild(card);
+      });
+
+      updateCategoryButtons();
+    }
+
+    document.addEventListener("click", event => {
+      const catBtn = event.target.closest("[data-category]");
+      if (catBtn) { selectedCategory = catBtn.dataset.category; renderTools(); return; }
+
+      const filterBtn = event.target.closest("[data-filter]");
+      if (filterBtn) {
+        selectedFilter = filterBtn.dataset.filter;
+        document.querySelectorAll("[data-filter]").forEach(b => {
+          const active = b === filterBtn;
+          b.setAttribute("aria-selected", String(active));
+          b.setAttribute("aria-pressed", String(active));
+        });
+        renderTools();
+        return;
+      }
+
+      const tagBtn = event.target.closest("[data-tag]");
+      if (tagBtn) {
+        $("search").value = tagBtn.dataset.tag;
+        renderTools();
+      }
     });
 
-    renderTools();
-  }
-});
+    $("search").addEventListener("input", renderTools);
+    $("sort").addEventListener("change", renderTools);
 
-$("search").addEventListener("input", renderTools);
-$("sort").addEventListener("change", renderTools);
-
-async function loadTools() {
-  try {
-    const response = await fetch(DATA_URL, {
-      cache: "no-store"
-    });
-
-    if (!response.ok) {
-      throw new Error("HTTP " + response.status);
-    }
-
-    const data = await response.json();
-
-    if (!Array.isArray(data.tools)) {
-      throw new Error("Invalid tools data");
-    }
-
-    tools = data.tools.filter(tool =>
-      tool &&
-      typeof tool.name === "string" &&
-      typeof tool.description === "string"
-    );
-
-    $("totalTools").textContent = tools.length;
-
-    renderCategories();
-    renderTools();
-
-  } catch (error) {
-    console.error("AI Hub error:", error);
-
-    $("results").textContent = "Unable to load AI tools.";
-
-    $("toolsGrid").replaceChildren(
-      element(
-        "div",
-        "empty",
-        "Check that docs/ai-tools.json exists and contains valid JSON."
-      )
-    );
-  }
-}
-
-loadTools();
-</script>
-
+    (async () => {
+      try {
+        const res = await fetch(DATA_URL, { cache: "no-store" });
+        if (!res.ok) throw new Error("HTTP " + res.status);
+        const data = await res.json();
+        tools = (data.tools || []).filter(t => t && typeof t.name === "string" && typeof t.description === "string");
+        $("totalTools").textContent = tools.length;
+        renderCategories();
+        renderTools();
+      } catch (err) {
+        console.error("AI Hub error:", err);
+        $("results").textContent = "Unable to load AI tools.";
+        $("toolsGrid").replaceChildren(el("div", "empty-state", "Could not load ai-tools.json."));
+      }
+    })();
+  </script>
 </body>
 </html>
