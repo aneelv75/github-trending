@@ -5,111 +5,111 @@
     <link>https://aneelv75.github.io/github-trending/</link>
     <description>Daily trending open-source GitHub repositories across AI, developer tools, and programming languages.</description>
     <language>en-us</language>
-    <lastBuildDate>Sat, 02 Jan 2027 08:46:32 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 09:14:37 +0000</lastBuildDate>
     <atom:link href="https://aneelv75.github.io/github-trending/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>physicsdolphin/nv-uefi-unlocker (Rust · 10,128 stars · 1,564 stars today)</title>
+      <title>physicsdolphin/nv-uefi-unlocker (Rust · 10,162 stars · 1,564 stars today)</title>
       <link>https://github.com/physicsdolphin/nv-uefi-unlocker</link>
       <guid isPermaLink="true">https://github.com/physicsdolphin/nv-uefi-unlocker</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -&gt; FWSEC/WPR2 -&gt; signed Booter -&gt; general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 &amp; GTX 16 Series.</description>
     </item>
     <item>
-      <title>mattpocock/skills (Shell · 365,324 stars · 1,051 stars today)</title>
+      <title>mattpocock/skills (Shell · 365,359 stars · 1,051 stars today)</title>
       <link>https://github.com/mattpocock/skills</link>
       <guid isPermaLink="true">https://github.com/mattpocock/skills</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Skills for Real Engineers. Straight from my .agents directory.</description>
     </item>
     <item>
-      <title>firecrawl/firecrawl (TypeScript · 228,687 stars · 909 stars today)</title>
+      <title>firecrawl/firecrawl (TypeScript · 228,718 stars · 909 stars today)</title>
       <link>https://github.com/firecrawl/firecrawl</link>
       <guid isPermaLink="true">https://github.com/firecrawl/firecrawl</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.</description>
     </item>
     <item>
-      <title>soxoj/maigret (Python · 43,991 stars · 684 stars today)</title>
+      <title>soxoj/maigret (Python · 44,007 stars · 684 stars today)</title>
       <link>https://github.com/soxoj/maigret</link>
       <guid isPermaLink="true">https://github.com/soxoj/maigret</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>🕵️‍♂️ Collect a dossier on a person by username from 30K websites</description>
     </item>
     <item>
       <title>KeygraphHQ/shannon (TypeScript · 56,599 stars · 444 stars today)</title>
       <link>https://github.com/KeygraphHQ/shannon</link>
       <guid isPermaLink="true">https://github.com/KeygraphHQ/shannon</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.</description>
     </item>
     <item>
-      <title>DavidHDev/react-bits (JavaScript · 56,996 stars · 397 stars today)</title>
+      <title>DavidHDev/react-bits (JavaScript · 57,013 stars · 397 stars today)</title>
       <link>https://github.com/DavidHDev/react-bits</link>
       <guid isPermaLink="true">https://github.com/DavidHDev/react-bits</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>The largest open-source library of animated, interactive, and customizable React &amp; Next.js components for building standout web products and experiences. Built for humans and AI agents.</description>
     </item>
     <item>
-      <title>OpenBMB/MiniCPM-o (Python · 28,453 stars · 362 stars today)</title>
+      <title>OpenBMB/MiniCPM-o (Python · 28,461 stars · 362 stars today)</title>
       <link>https://github.com/OpenBMB/MiniCPM-o</link>
       <guid isPermaLink="true">https://github.com/OpenBMB/MiniCPM-o</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>See, listen, and speak while thinking and acting.</description>
     </item>
     <item>
-      <title>hatchet-dev/hatchet (Go · 9,242 stars · 309 stars today)</title>
+      <title>hatchet-dev/hatchet (Go · 9,250 stars · 309 stars today)</title>
       <link>https://github.com/hatchet-dev/hatchet</link>
       <guid isPermaLink="true">https://github.com/hatchet-dev/hatchet</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>🪓 An orchestration engine for background tasks, AI agents, and durable workflows</description>
     </item>
     <item>
-      <title>unslothai/unsloth (Python · 86,724 stars · 200 stars today)</title>
+      <title>unslothai/unsloth (Python · 86,735 stars · 200 stars today)</title>
       <link>https://github.com/unslothai/unsloth</link>
       <guid isPermaLink="true">https://github.com/unslothai/unsloth</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.</description>
     </item>
     <item>
-      <title>huggingface/speech-to-speech (Python · 14,920 stars · 195 stars today)</title>
+      <title>huggingface/speech-to-speech (Python · 14,928 stars · 195 stars today)</title>
       <link>https://github.com/huggingface/speech-to-speech</link>
       <guid isPermaLink="true">https://github.com/huggingface/speech-to-speech</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Build voice agents with open-source models</description>
     </item>
     <item>
-      <title>NVIDIA/SkillEvaluator (Python · 6,090 stars · 177 stars today)</title>
+      <title>NVIDIA/SkillEvaluator (Python · 6,109 stars · 177 stars today)</title>
       <link>https://github.com/NVIDIA/SkillEvaluator</link>
       <guid isPermaLink="true">https://github.com/NVIDIA/SkillEvaluator</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Multi-tier framework for evaluating AI agent skills and plugins with quality gates, security scanning, harness compatibility checks, semantic overlap detection, synthetic evaluation dataset generation, and live agent evaluation that measures how skills affect agent behavior. Ships reusable CI templates that bring every check to any repository.</description>
     </item>
     <item>
-      <title>LadybirdBrowser/ladybird (Rust · 73,732 stars · 161 stars today)</title>
+      <title>LadybirdBrowser/ladybird (Rust · 73,739 stars · 161 stars today)</title>
       <link>https://github.com/LadybirdBrowser/ladybird</link>
       <guid isPermaLink="true">https://github.com/LadybirdBrowser/ladybird</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Truly independent web browser</description>
     </item>
     <item>
-      <title>google/osv-scanner (Go · 12,760 stars · 144 stars today)</title>
+      <title>google/osv-scanner (Go · 12,768 stars · 144 stars today)</title>
       <link>https://github.com/google/osv-scanner</link>
       <guid isPermaLink="true">https://github.com/google/osv-scanner</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Vulnerability scanner written in Go which uses the data provided by https://osv.dev</description>
     </item>
     <item>
-      <title>t8y2/motty (Go · 7,137 stars · 124 stars today)</title>
+      <title>t8y2/motty (Go · 7,155 stars · 124 stars today)</title>
       <link>https://github.com/t8y2/motty</link>
       <guid isPermaLink="true">https://github.com/t8y2/motty</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.</description>
     </item>
     <item>
-      <title>AlexsJones/llmfit (Rust · 42,603 stars · 45 stars today)</title>
+      <title>AlexsJones/llmfit (Rust · 42,608 stars · 45 stars today)</title>
       <link>https://github.com/AlexsJones/llmfit</link>
       <guid isPermaLink="true">https://github.com/AlexsJones/llmfit</guid>
-      <pubDate>Sat, 02 Jan 2027 08:46:32 +0000</pubDate>
+      <pubDate>Sat, 02 Jan 2027 09:14:37 +0000</pubDate>
       <description>Hundreds of models &amp; providers. One command to find what runs on your hardware.</description>
     </item>
   </channel>
