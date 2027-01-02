@@ -555,6 +555,7 @@ If you want me to give you the entire index.html file (all 360+ lines) — say s
 
           <div class="repo-meta">
             <span>Stars: ${formatStars(repo.stars)}</span>
+            <span>${escapeHTML(repo.today)}</span>
             <span>Forks: ${formatStars(repo.forks)}</span>
             ${growth.map(item => `<span>${escapeHTML(item)}</span>`).join("")}
           </div>
