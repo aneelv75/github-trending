@@ -1,16 +1,17 @@
 #!/usr/bin/env python3
-"""Collect GitHub repository popularity and historical growth data.
+"""Collect GitHub repository popularity, topics, and historical growth data.
 
-Reads docs/trending.json (written by update_trending.py), fetches
-repository metadata from the GitHub API, and merges a `popularity`
-block back into the same dashboard file.
+Reads docs/trending.json (written by update_trending.py), fetches repository
+metadata from the GitHub API (zero extra requests for topics/license), merges
+a `popularity` block back into docs/trending.json, and enriches matching items
+across daily/weekly/monthly/ai with live GitHub `topics`.
 """
 
 import json
 import os
 import subprocess
 import sys
-from datetime import datetime, timezone, timedelta
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import requests
@@ -64,17 +65,37 @@ def fetch_repository(session, name):
     response.raise_for_status()
     item = response.json()
 
-    # NOTE: "repo" (not "name") so it matches the trending schema.
+    license_info = item.get("license") or {}
     return {
         "repo": item["full_name"],
         "url": item["html_url"],
         "description": item.get("description") or "",
-        "language": item.get("language") or "Other",
+        "language": item.get("language") or None,
         "stars": item["stargazers_count"],
         "forks": item["forks_count"],
+        "open_issues": item.get("open_issues_count", 0),
+        "license": license_info.get("spdx_id") or None,
+        "topics": item.get("topics") or [],
         "created_at": item["created_at"],
         "pushed_at": item["pushed_at"],
     }
+
+
+def enrich_trending_sections(dashboard, current_by_lower):
+    """Propagate live topics (and exact API star counts when available) to trending lists."""
+    for period in ("daily", "weekly", "monthly", "ai"):
+        for item in dashboard.get(period, []):
+            key = (item.get("repo") or item.get("name") or "").strip().lower()
+            meta = current_by_lower.get(key)
+            if not meta:
+                continue
+            if meta.get("topics"):
+                item["topics"] = meta["topics"]
+            if meta.get("license") and not item.get("license"):
+                item["license"] = meta["license"]
+            # Keep star/fork counts consistent across all tabs
+            item["stars"] = meta["stars"]
+            item["forks"] = meta["forks"]
 
 
 def main():
@@ -100,7 +121,7 @@ def main():
         "User-Agent": "GitHub-Trending-Tracker",
     })
 
-    print(f"Collecting data for {len(names)} repositories...")
+    print(f"Collecting metadata & topics for {len(names)} repositories...")
     current = {}
 
     for index, name in enumerate(names, start=1):
@@ -108,7 +129,7 @@ def main():
         try:
             item = fetch_repository(session, name)
             if item:
-                current[name] = item
+                current[item["repo"]] = item
         except requests.RequestException as exc:
             print(f"API error for {name}: {exc}")
             raise
@@ -120,15 +141,13 @@ def main():
     }
 
     cutoff = now.date() - timedelta(days=MAX_HISTORY_DAYS)
-    snapshots = {
+    history["snapshots"] = {
         d: snap for d, snap in snapshots.items()
         if d >= cutoff.isoformat()
     }
-    history["snapshots"] = snapshots
 
-    # 7-day baseline for growth metrics.
     target_date = (now.date() - timedelta(days=7)).isoformat()
-    previous = snapshots.get(target_date, {}).get("repositories", {})
+    previous = history["snapshots"].get(target_date, {}).get("repositories", {})
 
     for name, item in current.items():
         old = previous.get(name)
@@ -166,7 +185,9 @@ def main():
         )[:25],
     }
 
-    # Merge — do not drop daily/weekly/monthly/ai/new_today.
+    current_by_lower = {name.lower(): meta for name, meta in current.items()}
+    enrich_trending_sections(dashboard, current_by_lower)
+
     dashboard["popularity_updated_at"] = now.strftime("%Y-%m-%d %H:%M UTC")
     dashboard["popularity"] = rankings
 
@@ -180,11 +201,9 @@ def main():
         encoding="utf-8",
     )
 
-    print("\nPopularity collection completed.")
+    print("\nPopularity & topic enrichment completed.")
     print(f"Repositories collected: {len(current)}")
-    print(f"Seven-day baseline available: {target_date in snapshots}")
-    print(f"History saved: {HISTORY_FILE}")
-    print(f"Dashboard updated: {DASHBOARD_FILE}")
+    print(f"Seven-day baseline available: {target_date in history['snapshots']}")
     return 0
 
 
